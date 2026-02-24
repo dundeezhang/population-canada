@@ -1,0 +1,391 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html,
+body {
+  height: 100dvh;
+  font-family: "Anonymous Pro", monospace;
+  color: #1a1a1a;
+  background: #fff;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+}
+
+/* ── Header ─────────────────────────────────────────────── */
+header {
+  padding: 1.2rem 2rem 0.8rem;
+  background: #fff;
+  border-bottom: 1px solid #e0ddd8;
+  z-index: 10;
+  position: relative;
+  text-align: center;
+}
+
+header h1 {
+
+  font-size: 1.8rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: #111;
+}
+
+header .subtitle {
+  font-size: 1rem;
+  color: #555;
+  margin-top: 0.5rem;
+}
+
+header .byline {
+  font-size: 0.8rem;
+  color: #888;
+  margin-top: 0.5rem;
+}
+
+header .byline a {
+  color: #666;
+  text-decoration: underline;
+  text-decoration-color: #ccc;
+}
+header .byline a:hover {
+  color: #111;
+}
+
+/* ── Layout ─────────────────────────────────────────────── */
+main {
+  display: flex;
+  flex: 1;
+  min-height: 0;
+  position: relative;
+}
+
+.map-container {
+  flex: 1;
+  position: relative;
+  overflow: hidden;
+  background: #fff;
+}
+
+.map-container svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+  will-change: transform;
+}
+
+/* ── Map paths ──────────────────────────────────────────── */
+.cd-region {
+  stroke: rgba(255, 255, 255, 0.5);
+  stroke-width: 0.4;
+  cursor: pointer;
+}
+
+.cd-region:hover {
+  stroke: #111;
+  stroke-width: 1.8;
+}
+
+.cd-region.selected {
+  stroke: #111;
+  stroke-width: 1.2;
+  stroke-linejoin: round;
+}
+
+.province-border {
+  fill: none;
+  stroke: #777;
+  stroke-width: 0.8;
+  pointer-events: none;
+}
+
+/* ── Tooltip ────────────────────────────────────────────── */
+.tooltip {
+  position: fixed;
+  pointer-events: none;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 2px;
+  padding: 0.55rem 0.75rem;
+  font-size: 0.83rem;
+  line-height: 1.4;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.12);
+  z-index: 100;
+  max-width: 280px;
+}
+
+.tooltip .tt-name {
+
+  font-weight: 700;
+  font-size: 0.95rem;
+}
+
+.tooltip .tt-detail {
+  color: #555;
+}
+
+.tooltip .tt-sub {
+  color: #888;
+  font-size: 0.78rem;
+}
+
+/* ── Legend ──────────────────────────────────────────────── */
+.legend {
+  position: absolute;
+  bottom: 1.5rem;
+  right: 1.5rem;
+  background: rgba(255, 255, 255, 0.94);
+  border: 1px solid #ddd;
+  border-radius: 2px;
+  padding: 0.7rem 0.9rem;
+  font-size: 0.78rem;
+  z-index: 50;
+  box-shadow: 0 1px 5px rgba(0, 0, 0, 0.08);
+}
+
+.legend h4 {
+
+  font-size: 0.85rem;
+  margin-bottom: 0.4rem;
+  color: #333;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  margin-bottom: 0.15rem;
+}
+
+.legend-swatch {
+  width: 18px;
+  height: 13px;
+  margin-right: 0.45rem;
+  border: 1px solid rgba(0, 0, 0, 0.08);
+  border-radius: 2px;
+  flex-shrink: 0;
+}
+
+.legend-label {
+  color: #444;
+}
+
+/* ── Zoom hint ─────────────────────────────────────────── */
+.zoom-hint {
+  position: absolute;
+  bottom: 1.5rem;
+  left: 1.5rem;
+  background: rgba(0, 0, 0, 0.7);
+  color: #fff;
+  font-size: 0.78rem;
+  padding: 0.4rem 0.75rem;
+  border-radius: 2px;
+  z-index: 50;
+  pointer-events: none;
+  animation: hintFade 4s ease-out forwards;
+}
+
+@keyframes hintFade {
+  0%, 70% { opacity: 1; }
+  100% { opacity: 0; }
+}
+
+/* ── Sidebar ────────────────────────────────────────────── */
+.sidebar-overlay {
+  position: absolute;
+  right: 0;
+  top: 0;
+  height: 100%;
+  width: 38%;
+  min-width: 360px;
+  background: #fff;
+  border-left: 1px solid #ddd;
+  z-index: 60;
+  overflow-y: auto;
+  animation: slideIn 0.25s ease-out;
+}
+
+@keyframes slideIn {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+.sidebar-inner {
+  padding: 1.5rem;
+}
+
+.sidebar-close {
+  position: sticky;
+  top: 0;
+  float: right;
+  background: rgba(255, 255, 255, 0.9);
+  border: none;
+  font-size: 1.6rem;
+  cursor: pointer;
+  color: #666;
+  line-height: 1;
+  z-index: 70;
+  padding: 0.3rem 0.5rem;
+}
+.sidebar-close:hover {
+  color: #111;
+}
+
+.sidebar-header {
+  margin-bottom: 1rem;
+  padding-right: 2rem;
+}
+
+.sidebar-header h2 {
+
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #111;
+}
+
+.sidebar-header p {
+  font-size: 0.9rem;
+  color: #666;
+  margin-top: 0.1rem;
+}
+
+/* ── Stats grid ─────────────────────────────────────────── */
+.stats-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 0.7rem;
+  margin-bottom: 1.2rem;
+}
+
+.stat-card {
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 2px;
+  padding: 0.6rem 0.8rem;
+}
+
+.stat-label {
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  color: #888;
+}
+
+.stat-value {
+
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #222;
+}
+
+.decade-badge {
+  display: inline-block;
+  padding: 0.1rem 0.45rem;
+  border-radius: 2px;
+  color: #fff;
+  font-size: 1rem;
+}
+
+/* ── Chart ──────────────────────────────────────────────── */
+.chart-container {
+  margin-bottom: 1.4rem;
+  padding: 0.5rem;
+  background: #fff;
+  border: 1px solid #ddd;
+  border-radius: 2px;
+}
+
+.chart-container svg {
+  width: 100%;
+  display: block;
+}
+
+.chart-bar-label {
+  font-size: 10px;
+  fill: #666;
+}
+
+.chart-val-label {
+  font-size: 7px;
+  fill: #555;
+}
+
+/* ── Wikipedia ──────────────────────────────────────────── */
+.wiki-section {
+  border-top: 1px solid #eee;
+  padding-top: 1rem;
+}
+
+.wiki-section h3 {
+
+  font-size: 1rem;
+  margin-bottom: 0.5rem;
+  color: #333;
+}
+
+.wiki-loading {
+  color: #999;
+  font-style: italic;
+  padding: 0.5rem 0;
+}
+
+.wiki-extract {
+  font-size: 0.88rem;
+  line-height: 1.6;
+  color: #333;
+  margin-bottom: 0.8rem;
+}
+
+.wiki-thumbnail {
+  float: right;
+  margin: 0 0 0.7rem 0.9rem;
+  max-width: 170px;
+  border-radius: 2px;
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.1);
+}
+
+.wiki-link {
+  display: inline-block;
+  font-size: 0.82rem;
+  color: #3366cc;
+  text-decoration: none;
+  border-bottom: 1px solid #99b3e6;
+  margin-bottom: 1.2rem;
+}
+.wiki-link:hover {
+  color: #1a3399;
+}
+
+.wiki-not-found {
+  color: #999;
+  font-style: italic;
+}
+
+.wiki-iframe {
+  width: 100%;
+  height: 55vh;
+  border: 1px solid #eee;
+  border-radius: 2px;
+  margin-top: 0.5rem;
+}
+
+/* ── Responsive ─────────────────────────────────────────── */
+@media (max-width: 900px) {
+  .sidebar-overlay {
+    width: 100%;
+    min-width: unset;
+  }
+  header h1 {
+    font-size: 1.3rem;
+  }
+  header .subtitle {
+    font-size: 0.85rem;
+  }
+}

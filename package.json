@@ -1,0 +1,23 @@
+{
+  "name": "population-canada",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --turbopack",
+    "build": "next build",
+    "serve": "npx serve@latest out -l 3000"
+  },
+  "dependencies": {
+    "next": "^15",
+    "react": "^19",
+    "react-dom": "^19",
+    "d3-zoom": "^3",
+    "d3-selection": "^3"
+  },
+  "devDependencies": {
+    "typescript": "^5",
+    "@types/react": "^19",
+    "@types/node": "^22",
+    "@types/d3-zoom": "^3",
+    "@types/d3-selection": "^3"
+  }
+}
