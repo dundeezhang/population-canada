@@ -181,14 +181,51 @@ async function fetchWiki(region: Region): Promise<WikiData | null> {
 
   const terms: string[] = [];
   if (!/^Division No/i.test(region.name)) {
-    // Try qualified name first for regional types so we get the
-    // regional municipality / district article, not the city
-    if (region.type === "RM" || region.type === "CDR")
-      terms.push(`Regional Municipality of ${region.name}`);
-    if (region.type === "RD")
-      terms.push(`${region.name} Regional District`);
-    if (region.type === "CT" || region.type === "MRC")
-      terms.push(`${region.name}, ${province}`);
+    // Try census-division-specific article names first to avoid
+    // getting city articles instead of region articles
+    switch (region.type) {
+      case "RM":
+        terms.push(`Regional Municipality of ${region.name}`);
+        terms.push(`${region.name} Region`);
+        break;
+      case "CDR":
+        terms.push(`${region.name} Region`);
+        terms.push(`Regional Municipality of ${region.name}`);
+        break;
+      case "RD":
+        terms.push(`${region.name} Regional District`);
+        break;
+      case "MRC":
+        terms.push(`${region.name} Regional County Municipality`);
+        terms.push(`${region.name} MRC`);
+        break;
+      case "CTY":
+        terms.push(`${region.name} County, ${province}`);
+        terms.push(`${region.name} County`);
+        break;
+      case "CT":
+        terms.push(`${region.name} County, ${province}`);
+        break;
+      case "DIS":
+        terms.push(`${region.name} District, ${province}`);
+        terms.push(`District of ${region.name}`);
+        break;
+      case "DM":
+        terms.push(`District Municipality of ${region.name}`);
+        terms.push(`${region.name} District, ${province}`);
+        break;
+      case "UC":
+        terms.push(`United Counties of ${region.name}`);
+        break;
+      case "REG":
+        terms.push(`${region.name} Region, ${province}`);
+        terms.push(`${region.name} Region`);
+        break;
+      case "TER":
+      case "TÉ":
+        terms.push(`${region.name}, ${province}`);
+        break;
+    }
     terms.push(`${region.name}, ${province}`);
     terms.push(region.name);
   } else {
