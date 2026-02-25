@@ -4,7 +4,16 @@
  * then outputs public/data/politics_map.json.
  */
 
-import { readFileSync, writeFileSync, mkdirSync } from "fs";
+import { readFileSync, writeFileSync, mkdirSync, existsSync } from "fs";
+
+if (!existsSync("public/data/map.json")) {
+  console.error("ERROR: public/data/map.json not found. Run build_map_data.mjs first.");
+  process.exit(1);
+}
+if (!existsSync("data/politics_data.json")) {
+  console.error("ERROR: data/politics_data.json not found. Run prepare_politics_data.py first.");
+  process.exit(1);
+}
 
 const mapData = JSON.parse(readFileSync("public/data/map.json", "utf-8"));
 const politicsData = JSON.parse(readFileSync("data/politics_data.json", "utf-8"));
@@ -64,9 +73,10 @@ const output = {
 };
 
 mkdirSync("public/data", { recursive: true });
-writeFileSync("public/data/politics_map.json", JSON.stringify(output));
+const serialized = JSON.stringify(output);
+writeFileSync("public/data/politics_map.json", serialized);
 
-const sizeMB = (Buffer.byteLength(JSON.stringify(output)) / (1024 * 1024)).toFixed(1);
+const sizeMB = (Buffer.byteLength(serialized) / (1024 * 1024)).toFixed(1);
 console.log(`Generated public/data/politics_map.json (${sizeMB} MB, ${regions.length} regions)`);
 console.log(`  ${elections.length} elections: ${elections[0]}–${elections[elections.length - 1]}`);
 

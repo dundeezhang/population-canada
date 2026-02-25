@@ -11,7 +11,6 @@ Outputs:
 """
 
 import json
-import os
 import re
 import sys
 from pathlib import Path
@@ -45,6 +44,7 @@ PARTY_MAP = {
     "Unionist": "Con",
     "National Liberal and Conservative": "Con",
     "National Government": "Con",
+    "Conservative (1867-1942)": "Con",
     # NDP / CCF
     "NDP": "NDP",
     "New Democratic Party": "NDP",
@@ -91,21 +91,167 @@ PROVINCE_MAP = {
     "Yukon Territory": "Yukon",
 }
 
-# Province code (first 2 digits of CDUID) → province name
-PROV_CODE_MAP = {
-    "10": "Newfoundland and Labrador",
-    "11": "Prince Edward Island",
-    "12": "Nova Scotia",
-    "13": "New Brunswick",
-    "24": "Quebec",
-    "35": "Ontario",
-    "46": "Manitoba",
-    "47": "Saskatchewan",
-    "48": "Alberta",
-    "59": "British Columbia",
-    "60": "Yukon",
-    "61": "Northwest Territories",
-    "62": "Nunavut",
+# ── City/region keyword → CDUID for provinces with numbered CDs ──────────
+# These provinces have census divisions named "Division No. X" with no
+# meaningful geographic name, so we map riding keywords to CDs manually.
+
+# Alberta CDs (4801–4819) — numbered only
+# Source: Statistics Canada Census Division Reference Maps
+KEYWORD_CD_MAP = {
+    "Alberta": {
+        "calgary": "4806",
+        "medicine hat": "4801",
+        "cypress": "4801",
+        "lethbridge": "4802",
+        "cardston": "4803",
+        "warner": "4803",
+        "pincher": "4803",
+        "macleod": "4803",
+        "crowsnest": "4803",
+        "claresholm": "4804",
+        "highwood": "4806",
+        "okotoks": "4806",
+        "banff": "4809",
+        "canmore": "4809",
+        "cochrane": "4806",
+        "airdrie": "4806",
+        "drumheller": "4805",
+        "stettler": "4807",
+        "hanna": "4804",
+        "red deer": "4808",
+        "lacombe": "4808",
+        "innisfail": "4808",
+        "ponoka": "4808",
+        "camrose": "4810",
+        "wainwright": "4807",
+        "lloydminster": "4810",
+        "vermilion": "4810",
+        "edmonton": "4811",
+        "sherwood park": "4811",
+        "st albert": "4811",
+        "spruce grove": "4811",
+        "fort saskatchewan": "4811",
+        "leduc": "4811",
+        "beaumont": "4811",
+        "wetaskiwin": "4812",
+        "vegreville": "4810",
+        "athabasca": "4813",
+        "westlock": "4813",
+        "barrhead": "4813",
+        "peace river": "4817",
+        "grande prairie": "4817",
+        "fort mcmurray": "4816",
+        "wood buffalo": "4816",
+        "cold lake": "4812",
+        "bonnyville": "4812",
+        "yellowhead": "4814",
+        "edson": "4814",
+        "hinton": "4814",
+        "whitecourt": "4813",
+        "elk island": "4811",
+        "lakeland": "4812",
+        "parkland": "4811",
+        "wild rose": "4809",
+        "crowfoot": "4805",
+        "battle river": "4807",
+        "bow river": "4805",
+        "foothills": "4806",
+    },
+    # Saskatchewan CDs (4701–4718) — numbered only
+    "Saskatchewan": {
+        "regina": "4706",
+        "moose jaw": "4707",
+        "swift current": "4708",
+        "estevan": "4701",
+        "weyburn": "4702",
+        "assiniboia": "4703",
+        "maple creek": "4704",
+        "kindersley": "4712",
+        "rosetown": "4711",
+        "saskatoon": "4711",
+        "prince albert": "4715",
+        "north battleford": "4712",
+        "battleford": "4712",
+        "meadow lake": "4717",
+        "yorkton": "4709",
+        "melville": "4705",
+        "melfort": "4714",
+        "humboldt": "4710",
+        "last mountain": "4706",
+        "souris": "4702",
+        "qu appelle": "4706",
+        "churchill river": "4718",
+        "desnethe": "4718",
+        "palliser": "4706",
+        "blackstrap": "4711",
+        "cypress hills": "4704",
+        "carlton": "4715",
+        "mackenzie": "4715",
+        "lake centre": "4706",
+        "tisdale": "4714",
+        "lanigan": "4710",
+        "moose mountain": "4701",
+        "long lake": "4706",
+    },
+    # Manitoba CDs (4601–4623) — numbered only
+    "Manitoba": {
+        "winnipeg": "4611",
+        "st boniface": "4611",
+        "kildonan": "4611",
+        "elmwood": "4611",
+        "transcona": "4611",
+        "charleswood": "4611",
+        "st james": "4611",
+        "assiniboia": "4611",
+        "st paul": "4611",
+        "brandon": "4607",
+        "souris": "4607",
+        "portage": "4609",
+        "neepawa": "4609",
+        "dauphin": "4617",
+        "swan river": "4620",
+        "churchill": "4623",
+        "keewatinook": "4622",
+        "selkirk": "4613",
+        "interlake": "4618",
+        "lisgar": "4603",
+        "marquette": "4607",
+        "provencher": "4602",
+        "macdonald": "4609",
+        "lakeside": "4610",
+        "riding mountain": "4615",
+        "spruce woods": "4607",
+        "saint boniface": "4611",
+    },
+    # Newfoundland and Labrador CDs (1001–1011) — numbered only
+    "Newfoundland and Labrador": {
+        "st john": "1001",
+        "st johns": "1001",
+        "mount pearl": "1001",
+        "avalon": "1001",
+        "conception bay": "1001",
+        "bonavista": "1007",
+        "trinity": "1007",
+        "burin": "1003",
+        "grand falls": "1006",
+        "windsor": "1006",
+        "gander": "1006",
+        "exploits": "1006",
+        "notre dame": "1008",
+        "humber": "1009",
+        "port au port": "1005",
+        "st barbe": "1009",
+        "corner brook": "1009",
+        "labrador": "1010",
+        "long range": "1009",
+        "cape spear": "1001",
+        "terra nova": "1007",
+        "random": "1007",
+        "burgeo": "1003",
+        "coast of bays": "1004",
+        "central newfoundland": "1006",
+        "twillingate": "1008",
+    },
 }
 
 
@@ -128,7 +274,7 @@ def normalize_party(name):
         return "Con"
     if "ndp" in lower or "new demo" in lower:
         return "NDP"
-    if "bloc" in lower and "béc" in lower.replace("bec", "béc"):
+    if "bloc" in lower and ("bec" in lower or "béc" in lower):
         return "BQ"
     if "green" in lower:
         return "Grn"
@@ -168,6 +314,8 @@ def clean_name(s):
         .replace("ü", "u")
         .replace("ç", "c")
     )
+    # Remove common prefixes (French articles in Quebec CD names)
+    s = re.sub(r"^(le |la |les |l )", "", s)
     # Remove common suffixes/prefixes
     s = re.sub(r"\b(county|region|regional|district|municipality|division)\b", "", s)
     s = re.sub(r"\bno\.\s*\d+", "", s)
@@ -179,15 +327,17 @@ def clean_name(s):
 
 def build_cd_lookup(map_data):
     """Build lookup structures for matching ridings to census divisions."""
-    cds_by_province = {}  # province → list of {id, name, clean_name}
+    cds_by_province = {}  # province → list of {id, name, clean, words}
     cd_by_id = {}
 
     for r in map_data["regions"]:
         prov = r["pr"]
+        cleaned = clean_name(r["n"])
         cd_info = {
             "id": r["id"],
             "name": r["n"],
-            "clean": clean_name(r["n"]),
+            "clean": cleaned,
+            "words": set(cleaned.split()) if cleaned else set(),
         }
         cd_by_id[r["id"]] = cd_info
         cds_by_province.setdefault(prov, []).append(cd_info)
@@ -196,7 +346,18 @@ def build_cd_lookup(map_data):
 
 
 def match_riding_to_cd(riding_name, province, cds_by_province):
-    """Try to match a riding to a census division within the same province."""
+    """Match a riding to a census division using multiple strategies."""
+    # Strategy 1: keyword lookup for numbered-CD provinces
+    keyword_map = KEYWORD_CD_MAP.get(province, {})
+    if keyword_map:
+        riding_lower = riding_name.lower().replace("--", " ").replace("-", " ")
+        riding_lower = riding_lower.replace(".", " ").replace("'", " ")
+        # Try longest keyword matches first (more specific)
+        for keyword in sorted(keyword_map.keys(), key=len, reverse=True):
+            if keyword in riding_lower:
+                return keyword_map[keyword]
+
+    # Strategy 2: name-based matching for named CDs
     cds = cds_by_province.get(province, [])
     if not cds:
         return None
@@ -207,23 +368,57 @@ def match_riding_to_cd(riding_name, province, cds_by_province):
 
     riding_words = set(riding_clean.split())
 
-    # Exact match
+    # 2a: Exact clean name match
     for cd in cds:
-        if cd["clean"] == riding_clean:
+        if cd["clean"] and cd["clean"] == riding_clean:
             return cd["id"]
 
-    # Check if CD name is contained in riding name or vice versa
+    # 2b: Check if any CD name is fully contained in the riding name
+    #     e.g., riding "Kamouraska--Rivière-du-Loup" contains CD "Kamouraska"
+    best_match = None
+    best_len = 0
+    for cd in cds:
+        if not cd["clean"]:
+            continue
+        # CD name appears as substring of riding name
+        if cd["clean"] in riding_clean and len(cd["clean"]) > best_len:
+            best_len = len(cd["clean"])
+            best_match = cd["id"]
+        # Riding name appears as substring of CD name
+        elif riding_clean in cd["clean"] and len(riding_clean) > best_len:
+            best_len = len(riding_clean)
+            best_match = cd["id"]
+
+    if best_match and best_len >= 3:
+        return best_match
+
+    # 2c: First-word match (for ridings like "Toronto Centre" → CD "Toronto")
+    if riding_words:
+        first_word = riding_clean.split()[0]
+        if len(first_word) >= 4:  # Skip very short words
+            for cd in cds:
+                if cd["clean"] == first_word:
+                    return cd["id"]
+                # Also check if first word of riding matches first word of CD
+                cd_first = cd["clean"].split()[0] if cd["clean"] else ""
+                if cd_first == first_word and len(first_word) >= 5:
+                    return cd["id"]
+
+    # 2d: Word overlap scoring (relaxed threshold)
     best_score = 0
     best_id = None
     for cd in cds:
-        cd_words = set(cd["clean"].split())
-        if not cd_words:
+        if not cd["words"]:
             continue
-        # Word overlap score
-        overlap = riding_words & cd_words
+        overlap = riding_words & cd["words"]
         if overlap:
-            score = len(overlap) / max(len(cd_words), len(riding_words))
-            if score > best_score and score >= 0.5:
+            # Weight by length of overlapping words (longer = more specific)
+            weight = sum(len(w) for w in overlap)
+            score = weight / max(
+                sum(len(w) for w in cd["words"]),
+                sum(len(w) for w in riding_words),
+            )
+            if score > best_score and score >= 0.4 and weight >= 5:
                 best_score = score
                 best_id = cd["id"]
 
@@ -272,11 +467,9 @@ def main():
     print(f"  {len(df)} candidate records loaded")
 
     # ── Identify columns ──────────────────────────────────────
-    # The CSV has varied column names across versions
     cols = df.columns.tolist()
     print(f"  Columns: {cols[:8]}...")
 
-    # Try to find the key columns
     def find_col(patterns):
         for p in patterns:
             for c in cols:
@@ -288,13 +481,9 @@ def main():
     riding_col = find_col(["Constituency", "Riding", "Electoral"])
     party_col = find_col(["Political_Affiliation", "Party", "Affiliation"])
     votes_col = find_col(["Votes"])
-    result_col = find_col(["Result"])
     date_col = find_col(["Election_Date", "Date"])
 
     if not all([province_col, riding_col, party_col, votes_col, date_col]):
-        print(f"  WARNING: Missing columns. Found: prov={province_col}, "
-              f"riding={riding_col}, party={party_col}, votes={votes_col}, date={date_col}")
-        # Try alternative: just use what we have
         if not province_col:
             province_col = "Province"
         if not riding_col:
@@ -306,7 +495,18 @@ def main():
         if not date_col:
             date_col = "Election_Date"
 
-    print(f"  Using columns: Province={province_col}, Riding={riding_col}, "
+    missing = [
+        name for name, col in [
+            ("Province", province_col), ("Riding", riding_col),
+            ("Party", party_col), ("Votes", votes_col), ("Date", date_col),
+        ]
+        if col not in df.columns
+    ]
+    if missing:
+        sys.exit(f"ERROR: Required columns not found in DataFrame: {', '.join(missing)}\n"
+                 f"  Available columns: {list(df.columns)}")
+
+    print(f"  Using: Province={province_col}, Riding={riding_col}, "
           f"Party={party_col}, Votes={votes_col}, Date={date_col}")
 
     # ── Filter to general elections only ──────────────────────
@@ -319,34 +519,34 @@ def main():
     # ── Process: extract year, normalize ──────────────────────
     print("\n[3/4] Processing election data...")
 
-    # Extract election year
     df["year"] = pd.to_datetime(df[date_col], errors="coerce").dt.year
     df = df.dropna(subset=["year"])
     df["year"] = df["year"].astype(int)
 
-    # Normalize party and province
     df["party_key"] = df[party_col].apply(normalize_party)
     df["prov_norm"] = df[province_col].apply(normalize_province)
 
-    # Clean votes column
     df[votes_col] = pd.to_numeric(df[votes_col], errors="coerce").fillna(0).astype(int)
+
+    # Drop candidates with unknown/unrecorded party affiliation
+    unknown_affiliations = {"Unknown", "Opposition"}
+    before_unk = len(df)
+    df = df[~df[party_col].isin(unknown_affiliations)].copy()
+    print(f"  Dropped {before_unk - len(df)} records with unknown party affiliation")
 
     elections = sorted(df["year"].unique())
     print(f"  {len(elections)} elections: {elections[0]}–{elections[-1]}")
-    print(f"  Elections: {elections}")
 
     # ── Match ridings to CDs ──────────────────────────────────
     print("\n[4/4] Mapping ridings to census divisions...")
 
-    # Build riding → CD mapping
     riding_cd_cache = {}
     match_count = 0
     fallback_count = 0
-    total_ridings = 0
 
-    # Get unique riding/province combos
     riding_provs = df[[riding_col, "prov_norm"]].drop_duplicates()
     total_ridings = len(riding_provs)
+    unmatched_by_prov = {}
 
     for _, row in riding_provs.iterrows():
         riding = row[riding_col]
@@ -358,22 +558,35 @@ def main():
             riding_cd_cache[key] = [cd_id]
             match_count += 1
         else:
-            # Fallback: distribute to all CDs in province
+            # Province-level fallback: distribute to all CDs in province
+            # using equal weight (will be divided by count later)
             prov_cds = [cd["id"] for cd in cds_by_province.get(prov, [])]
             if prov_cds:
                 riding_cd_cache[key] = prov_cds
                 fallback_count += 1
+                unmatched_by_prov.setdefault(prov, []).append(riding)
             else:
                 riding_cd_cache[key] = []
 
-    print(f"  Direct matches: {match_count}/{total_ridings} "
-          f"({match_count*100//total_ridings}%)")
+    pct = match_count * 100 // total_ridings if total_ridings else 0
+    print(f"  Direct matches: {match_count}/{total_ridings} ({pct}%)")
     print(f"  Province fallback: {fallback_count}")
     print(f"  Unmatched: {total_ridings - match_count - fallback_count}")
 
+    # Show unmatched by province
+    for prov in sorted(unmatched_by_prov.keys()):
+        ridings = unmatched_by_prov[prov]
+        print(f"    {prov}: {len(ridings)} unmatched")
+
     # ── Aggregate per CD per election ─────────────────────────
-    # For each CD + election year: total votes per party
-    cd_elections = {}  # cd_id → { year → { party_key → total_votes } }
+    # Two-pass approach:
+    #   1. Direct-matched ridings: aggregate their votes normally
+    #   2. Province-fallback ridings: compute province-level seat counts
+    #      and distribute to CDs that have no direct data
+
+    # Pass 1: direct matches only
+    cd_elections = {}  # cd_id → { year → { party → total_votes } }
+    cd_direct = set()  # CDs that have at least one directly-matched riding
 
     for _, row in df.iterrows():
         riding = row[riding_col]
@@ -385,14 +598,53 @@ def main():
         key = (riding, prov)
         cd_ids = riding_cd_cache.get(key, [])
 
-        for cd_id in cd_ids:
-            if cd_id not in cd_elections:
-                cd_elections[cd_id] = {}
-            if year not in cd_elections[cd_id]:
-                cd_elections[cd_id][year] = {}
-            cd_elections[cd_id][year][party] = (
-                cd_elections[cd_id][year].get(party, 0) + votes
-            )
+        # Only process direct matches (single CD) in this pass
+        if len(cd_ids) != 1:
+            continue
+
+        cd_id = cd_ids[0]
+        cd_direct.add(cd_id)
+        cd_elections.setdefault(cd_id, {}).setdefault(year, {})
+        cd_elections[cd_id][year][party] = (
+            cd_elections[cd_id][year].get(party, 0) + votes
+        )
+
+    # Pass 2: province-level aggregation for CDs with no direct data
+    # For each province + year: compute overall party vote totals from
+    # ALL ridings (direct + fallback) to get province-level result
+    prov_year_votes = {}  # (prov, year) → { party → total_votes }
+
+    for _, row in df.iterrows():
+        prov = row["prov_norm"]
+        year = row["year"]
+        party = row["party_key"]
+        votes = row[votes_col]
+
+        k = (prov, year)
+        prov_year_votes.setdefault(k, {})
+        prov_year_votes[k][party] = prov_year_votes[k].get(party, 0) + votes
+
+    # Assign province-level data to CDs that lack direct matches
+    all_cd_ids = set(cd_by_id.keys())
+    cds_without_direct = all_cd_ids - cd_direct
+
+    for cd_id in cds_without_direct:
+        prov = None
+        for r in map_data["regions"]:
+            if r["id"] == cd_id:
+                prov = r["pr"]
+                break
+        if not prov:
+            continue
+
+        for year in elections:
+            k = (prov, year)
+            if k in prov_year_votes:
+                cd_elections.setdefault(cd_id, {})
+                cd_elections[cd_id][year] = dict(prov_year_votes[k])
+
+    print(f"\n  CDs with direct riding data: {len(cd_direct)}")
+    print(f"  CDs using province-level data: {len(cds_without_direct)}")
 
     # ── Convert to vote percentages and determine winners ─────
     politics_data = {}
@@ -404,14 +656,12 @@ def main():
             if total_votes == 0:
                 continue
 
-            # Convert to integer percentages
             vote_pcts = {}
             for party, votes in parties.items():
                 pct = round(votes * 100 / total_votes)
                 if pct > 0:
                     vote_pcts[party] = pct
 
-            # Determine winner
             winner = max(parties, key=parties.get)
 
             el[str(year)] = {

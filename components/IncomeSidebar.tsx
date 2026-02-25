@@ -73,7 +73,7 @@ export default memo(function IncomeSidebar({ region, onClose }: Props) {
   return (
     <div className="sidebar-overlay">
       <div className="sidebar-inner">
-        <button className="sidebar-close" onClick={onClose}>
+        <button className="sidebar-close" onClick={onClose} aria-label="Close">
           &times;
         </button>
 

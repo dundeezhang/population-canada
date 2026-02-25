@@ -69,7 +69,8 @@ export default memo(function Timeline({
 
   if (elections.length === 0) return null;
 
-  const currentIdx = elections.indexOf(selectedYear);
+  const rawIdx = elections.indexOf(selectedYear);
+  const currentIdx = rawIdx >= 0 ? rawIdx : 0;
   const pct =
     elections.length > 1
       ? (currentIdx / (elections.length - 1)) * 100

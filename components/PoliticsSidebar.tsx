@@ -1,6 +1,7 @@
 "use client";
 
 import { memo, useEffect, useState, useCallback } from "react";
+import DOMPurify from "dompurify";
 import {
   type PoliticsRegion,
   PARTY_COLORS,
@@ -34,8 +35,12 @@ export default memo(function PoliticsSidebar({
   const [hoverYear, setHoverYear] = useState<string | null>(null);
 
   useEffect(() => {
+    const controller = new AbortController();
     setWiki("loading");
-    fetchWiki(region).then((data) => setWiki(data ?? "none"));
+    fetchWiki(region, controller.signal).then((data) => {
+      if (!controller.signal.aborted) setWiki(data ?? "none");
+    });
+    return () => controller.abort();
   }, [region.id]);
 
   const el = region.elections;
@@ -77,7 +82,7 @@ export default memo(function PoliticsSidebar({
   return (
     <div className="sidebar-overlay">
       <div className="sidebar-inner">
-        <button className="sidebar-close" onClick={onClose}>
+        <button className="sidebar-close" onClick={onClose} aria-label="Close">
           &times;
         </button>
 
@@ -374,7 +379,7 @@ function PartyChart({
 
 /* ── Wikipedia fetching ───────────────────────────────── */
 
-async function fetchWiki(region: PoliticsRegion): Promise<WikiData | null> {
+async function fetchWiki(region: PoliticsRegion, signal?: AbortSignal): Promise<WikiData | null> {
   const province = region.province.replace(/ \/ .+$/, "");
 
   const terms: string[] = [];
@@ -429,17 +434,19 @@ async function fetchWiki(region: PoliticsRegion): Promise<WikiData | null> {
   }
 
   for (const term of terms) {
-    const data = await tryWikiSummary(term);
+    if (signal?.aborted) return null;
+    const data = await tryWikiSummary(term, signal);
     if (data) return data;
   }
 
-  return wikiSearch(`${region.name} ${province} Canada`);
+  return wikiSearch(`${region.name} ${province} Canada`, signal);
 }
 
-async function tryWikiSummary(term: string): Promise<WikiData | null> {
+async function tryWikiSummary(term: string, signal?: AbortSignal): Promise<WikiData | null> {
   try {
     const r = await fetch(
-      `https://en.wikipedia.org/api/rest_v1/page/summary/${encodeURIComponent(term)}`
+      `https://en.wikipedia.org/api/rest_v1/page/summary/${encodeURIComponent(term)}`,
+      { signal: signal ?? AbortSignal.timeout(5000) }
     );
     if (!r.ok) return null;
     const data = await r.json();
@@ -450,16 +457,17 @@ async function tryWikiSummary(term: string): Promise<WikiData | null> {
   }
 }
 
-async function wikiSearch(query: string): Promise<WikiData | null> {
+async function wikiSearch(query: string, signal?: AbortSignal): Promise<WikiData | null> {
   try {
     const r = await fetch(
-      `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=${encodeURIComponent(query)}&format=json&origin=*&srlimit=1`
+      `https://en.wikipedia.org/w/api.php?action=query&list=search&srsearch=${encodeURIComponent(query)}&format=json&origin=*&srlimit=1`,
+      { signal: signal ?? AbortSignal.timeout(5000) }
     );
     if (!r.ok) return null;
     const data = await r.json();
     const title = data.query?.search?.[0]?.title;
     if (!title) return null;
-    return tryWikiSummary(title);
+    return tryWikiSummary(title, signal);
   } catch {
     return null;
   }
@@ -468,6 +476,10 @@ async function wikiSearch(query: string): Promise<WikiData | null> {
 /* ── Wikipedia content ────────────────────────────────── */
 
 function WikiContent({ data }: { data: WikiData }) {
+  const cleanExtract = data.extract_html
+    ? DOMPurify.sanitize(data.extract_html)
+    : null;
+
   return (
     <>
       {data.thumbnail?.source && (
@@ -478,10 +490,10 @@ function WikiContent({ data }: { data: WikiData }) {
           loading="lazy"
         />
       )}
-      {data.extract_html ? (
+      {cleanExtract ? (
         <div
           className="wiki-extract"
-          dangerouslySetInnerHTML={{ __html: data.extract_html }}
+          dangerouslySetInnerHTML={{ __html: cleanExtract }}
         />
       ) : data.extract ? (
         <p className="wiki-extract">{data.extract}</p>
@@ -491,7 +503,7 @@ function WikiContent({ data }: { data: WikiData }) {
           className="wiki-link"
           href={data.content_urls.desktop.page}
           target="_blank"
-          rel="noopener"
+          rel="noopener noreferrer"
         >
           View the full article on Wikipedia &rarr;
         </a>

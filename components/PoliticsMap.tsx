@@ -58,6 +58,7 @@ export default function PoliticsMap() {
   const isZooming = useRef(false);
 
   const [mapData, setMapData] = useState<MapData | null>(null);
+  const [error, setError] = useState<string | null>(null);
   const [selected, setSelected] = useState<PoliticsRegion | null>(null);
   const [selectedYear, setSelectedYear] = useState<number>(2021);
   const [showZoomHint, setShowZoomHint] = useState(true);
@@ -70,15 +71,21 @@ export default function PoliticsMap() {
   // Load pre-computed politics map data
   useEffect(() => {
     fetch("/data/politics_map.json")
-      .then((r) => r.json())
+      .then((r) => {
+        if (!r.ok) throw new Error(`HTTP ${r.status}`);
+        return r.json();
+      })
       .then((data: MapData) => {
         setMapData(data);
+        setError(null);
         // Default to latest election
         if (data.elections.length > 0) {
           setSelectedYear(data.elections[data.elections.length - 1]);
         }
       })
-      .catch(console.error);
+      .catch((err) => {
+        setError(err.message || "Failed to load map data");
+      });
   }, []);
 
   // D3 zoom
@@ -193,6 +200,43 @@ export default function PoliticsMap() {
   const onYearChange = useCallback((year: number) => {
     setSelectedYear(year);
   }, []);
+
+  if (error) {
+    return (
+      <div
+        className="map-container"
+        style={{
+          display: "flex",
+          flexDirection: "column",
+          alignItems: "center",
+          justifyContent: "center",
+          gap: "1rem",
+        }}
+      >
+        <p style={{ color: "#c00" }}>Failed to load map data: {error}</p>
+        <button
+          onClick={() => {
+            setError(null);
+            fetch("/data/politics_map.json")
+              .then((r) => {
+                if (!r.ok) throw new Error(`HTTP ${r.status}`);
+                return r.json();
+              })
+              .then((data: MapData) => {
+                setMapData(data);
+                if (data.elections.length > 0) {
+                  setSelectedYear(data.elections[data.elections.length - 1]);
+                }
+              })
+              .catch((err) => setError(err.message || "Failed to load map data"));
+          }}
+          style={{ padding: "0.5rem 1rem", cursor: "pointer" }}
+        >
+          Retry
+        </button>
+      </div>
+    );
+  }
 
   if (!mapData) {
     return (

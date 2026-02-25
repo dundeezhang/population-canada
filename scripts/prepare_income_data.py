@@ -147,7 +147,7 @@ def process_income(df):
 
         values = list(by_year.values())
         highest = max(values)
-        highest_year = [y for y, v in by_year.items() if v == highest][0]
+        highest_year = next(y for y, v in by_year.items() if v == highest)
 
         income_data[cduid] = {
             "byYear": by_year,

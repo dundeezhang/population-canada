@@ -20,7 +20,7 @@ const sections = [
     title: "Politics",
     desc: "How has the political landscape shifted? Voting patterns and representation mapped by census division.",
     accent: "#a50f15",
-    status: "",
+    status: "Coming soon",
   },
   {
     href: "/income",
