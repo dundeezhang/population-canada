@@ -20,7 +20,7 @@ const sections = [
     title: "Politics",
     desc: "How has the political landscape shifted? Voting patterns and representation mapped by census division.",
     accent: "#a50f15",
-    status: "Coming soon",
+    status: "",
   },
   {
     href: "/income",
@@ -68,7 +68,7 @@ export default function LandingPage() {
         <footer className="landing-footer">
           <p>
             By{" "}
-            <a href="https://dundeezhang.com" target="_blank" rel="noopener">
+            <a href="https://dundeezhang.com" target="_blank" rel="noopener noreferrer">
               Dundee Zhang
             </a>
             {" "}&middot; 2026
@@ -78,7 +78,7 @@ export default function LandingPage() {
             <a
               href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710013901"
               target="_blank"
-              rel="noopener"
+              rel="noopener noreferrer"
             >
               Statistics Canada
             </a>

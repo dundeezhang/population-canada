@@ -21,7 +21,7 @@ export default function PopulationPage() {
           <a
             href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710013901"
             target="_blank"
-            rel="noopener"
+            rel="noopener noreferrer"
           >
             Statistics Canada
           </a>
@@ -29,11 +29,11 @@ export default function PopulationPage() {
         </p>
         <p className="byline">
           By{" "}
-          <a href="https://dundeezhang.com" target="_blank" rel="noopener">
+          <a href="https://dundeezhang.com" target="_blank" rel="noopener noreferrer">
             Dundee Zhang
           </a>{" "}
           2026, inspired by{" "}
-          <a href="https://audrlo.com/map" target="_blank" rel="noopener">
+          <a href="https://audrlo.com/map" target="_blank" rel="noopener noreferrer">
             Audrey Lo
           </a>
         </p>

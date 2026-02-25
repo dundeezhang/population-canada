@@ -43,7 +43,21 @@ def download_file(url, dest_dir, desc="file"):
             print(f"\r  {len(data)*100//total}%", end="", flush=True)
     print()
     with zipfile.ZipFile(io.BytesIO(bytes(data))) as zf:
-        zf.extractall(dest_dir)
+        for member in zf.infolist():
+            member_path = os.path.normpath(member.filename)
+            if os.path.isabs(member_path) or ".." in member_path.split(os.sep):
+                print(f"  Skipping unsafe path: {member.filename}")
+                continue
+            target = os.path.join(dest_dir, member_path)
+            if not os.path.commonpath([dest_dir, target]).startswith(str(dest_dir)):
+                print(f"  Skipping path traversal: {member.filename}")
+                continue
+            if member.is_dir():
+                os.makedirs(target, exist_ok=True)
+            else:
+                os.makedirs(os.path.dirname(target), exist_ok=True)
+                with zf.open(member) as src, open(target, "wb") as dst:
+                    dst.write(src.read())
 
 
 def load_income():
@@ -76,8 +90,12 @@ def process_income(df):
     print("\n[2/2] Processing income data...")
 
     # Filter for overall totals (all household sizes, all household types)
-    size_col = [c for c in df.columns if "Household size" in c][0]
-    type_col = [c for c in df.columns if "Household type" in c][0]
+    size_col = next((c for c in df.columns if "Household size" in c), None)
+    if size_col is None:
+        sys.exit("ERROR: No column matching 'Household size' found in CSV.")
+    type_col = next((c for c in df.columns if "Household type" in c), None)
+    if type_col is None:
+        sys.exit("ERROR: No column matching 'Household type' found in CSV.")
 
     mask = (
         (df[size_col] == "Total - Households by household size")
@@ -93,12 +111,20 @@ def process_income(df):
     print(f"  Found {len(cd)} census divisions.")
 
     # Find income columns
-    inc_2020_col = [c for c in df.columns if "total income (2020)" in c.lower()][0]
-    inc_2015_col = [c for c in df.columns if "total income (2015)" in c.lower()][0]
+    inc_2020_col = next((c for c in df.columns if "total income (2020)" in c.lower()), None)
+    if inc_2020_col is None:
+        sys.exit("ERROR: No column matching 'total income (2020)' found in CSV.")
+    inc_2015_col = next((c for c in df.columns if "total income (2015)" in c.lower()), None)
+    if inc_2015_col is None:
+        sys.exit("ERROR: No column matching 'total income (2015)' found in CSV.")
 
     # Also get after-tax income
-    aft_2020_col = [c for c in df.columns if "after-tax income (2020)" in c.lower()][0]
-    aft_2015_col = [c for c in df.columns if "after-tax income (2015)" in c.lower()][0]
+    aft_2020_col = next((c for c in df.columns if "after-tax income (2020)" in c.lower()), None)
+    if aft_2020_col is None:
+        sys.exit("ERROR: No column matching 'after-tax income (2020)' found in CSV.")
+    aft_2015_col = next((c for c in df.columns if "after-tax income (2015)" in c.lower()), None)
+    if aft_2015_col is None:
+        sys.exit("ERROR: No column matching 'after-tax income (2015)' found in CSV.")
 
     # Build income data dict
     income_data = {}
@@ -171,7 +197,8 @@ def main():
         (60000, 72000, "$60K-$72K"),
         (72000, 84000, "$72K-$84K"),
         (84000, 100000, "$84K-$100K"),
-        (100000, float("inf"), "> $100K"),
+        (100000, 132000, "$100K-$132K"),
+        (132000, float("inf"), "> $132K"),
     ]
     print("\n  Income bracket distribution (2020):")
     for lo, hi, label in brackets:

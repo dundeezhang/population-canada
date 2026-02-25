@@ -85,3 +85,46 @@ export function fmtIncomeShort(n: number): string {
   if (n >= 1_000) return "$" + Math.round(n / 1_000) + "K";
   return "$" + String(n);
 }
+
+/* ── Politics types ────────────────────────────────────── */
+
+export interface ElectionResult {
+  w: string; // winning party key
+  v: Record<string, number>; // party key → vote share (0–100)
+}
+
+export interface PoliticsRegion {
+  id: string;
+  d: string;
+  name: string;
+  type: string;
+  province: string;
+  elections: Record<string, ElectionResult>; // year → result
+}
+
+export const PARTY_COLORS: Record<string, string> = {
+  Lib: "#d71920",
+  Con: "#1a4782",
+  NDP: "#f58220",
+  BQ: "#33b2cc",
+  Grn: "#3d9b35",
+  Ref: "#00529f",
+  SC: "#90bb57",
+  Oth: "#999999",
+};
+
+export const PARTY_NAMES: Record<string, string> = {
+  Lib: "Liberal",
+  Con: "Conservative",
+  NDP: "NDP",
+  BQ: "Bloc Québécois",
+  Grn: "Green",
+  Ref: "Reform/Alliance",
+  SC: "Social Credit",
+  Oth: "Other",
+};
+
+export function getPartyColor(party: string | null): string {
+  if (!party) return NO_DATA_COLOR;
+  return PARTY_COLORS[party] ?? NO_DATA_COLOR;
+}

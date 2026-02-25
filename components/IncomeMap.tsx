@@ -67,7 +67,10 @@ export default function IncomeMap() {
   // Load pre-computed income map data
   useEffect(() => {
     fetch("/data/income_map.json")
-      .then((r) => r.json())
+      .then((r) => {
+        if (!r.ok) throw new Error(`Failed to load map data: ${r.status} ${r.statusText}`);
+        return r.json();
+      })
       .then(setMapData)
       .catch(console.error);
   }, []);

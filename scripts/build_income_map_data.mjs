@@ -34,9 +34,10 @@ const output = {
 };
 
 mkdirSync("public/data", { recursive: true });
-writeFileSync("public/data/income_map.json", JSON.stringify(output));
+const serialized = JSON.stringify(output);
+writeFileSync("public/data/income_map.json", serialized);
 
-const sizeMB = (Buffer.byteLength(JSON.stringify(output)) / (1024 * 1024)).toFixed(1);
+const sizeMB = (Buffer.byteLength(serialized) / (1024 * 1024)).toFixed(1);
 console.log(`Generated public/data/income_map.json (${sizeMB} MB, ${regions.length} regions)`);
 
 // Income bracket distribution
@@ -45,7 +46,8 @@ const brackets = [
   [60000, 72000, "$60K-$72K"],
   [72000, 84000, "$72K-$84K"],
   [84000, 100000, "$84K-$100K"],
-  [100000, Infinity, "> $100K"],
+  [100000, 132000, "$100K-$132K"],
+  [132000, Infinity, "> $132K"],
 ];
 const noData = regions.filter((r) => r.mi == null).length;
 
