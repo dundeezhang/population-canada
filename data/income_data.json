@@ -1,0 +1,4104 @@
+{
+  "1001": {
+    "byYear": {
+      "2015": 81000,
+      "2020": 78500
+    },
+    "latest": 78500,
+    "highest": 81000,
+    "highestYear": "2015",
+    "afterTax": {
+      "2015": 70000,
+      "2020": 68000
+    },
+    "geo": "Division No.  1"
+  },
+  "1002": {
+    "byYear": {
+      "2015": 66000,
+      "2020": 60400
+    },
+    "latest": 60400,
+    "highest": 66000,
+    "highestYear": "2015",
+    "afterTax": {
+      "2015": 59200,
+      "2020": 54800
+    },
+    "geo": "Division No.  2"
+  },
+  "1003": {
+    "byYear": {
+      "2015": 60800,
+      "2020": 62000
+    },
+    "latest": 62000,
+    "highest": 62000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 55600,
+      "2020": 56400
+    },
+    "geo": "Division No.  3"
+  },
+  "1004": {
+    "byYear": {
+      "2015": 48000,
+      "2020": 51200
+    },
+    "latest": 51200,
+    "highest": 51200,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 44400,
+      "2020": 47200
+    },
+    "geo": "Division No.  4"
+  },
+  "1005": {
+    "byYear": {
+      "2015": 67500,
+      "2020": 67500
+    },
+    "latest": 67500,
+    "highest": 67500,
+    "highestYear": "2015",
+    "afterTax": {
+      "2015": 60000,
+      "2020": 59600
+    },
+    "geo": "Division No.  5"
+  },
+  "1006": {
+    "byYear": {
+      "2015": 66500,
+      "2020": 67000
+    },
+    "latest": 67000,
+    "highest": 67000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 58800,
+      "2020": 59600
+    },
+    "geo": "Division No.  6"
+  },
+  "1007": {
+    "byYear": {
+      "2015": 62000,
+      "2020": 60400
+    },
+    "latest": 60400,
+    "highest": 62000,
+    "highestYear": "2015",
+    "afterTax": {
+      "2015": 55600,
+      "2020": 54400
+    },
+    "geo": "Division No.  7"
+  },
+  "1008": {
+    "byYear": {
+      "2015": 56000,
+      "2020": 57600
+    },
+    "latest": 57600,
+    "highest": 57600,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 51200,
+      "2020": 52400
+    },
+    "geo": "Division No.  8"
+  },
+  "1009": {
+    "byYear": {
+      "2015": 64500,
+      "2020": 65000
+    },
+    "latest": 65000,
+    "highest": 65000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 58400,
+      "2020": 58000
+    },
+    "geo": "Division No.  9"
+  },
+  "1010": {
+    "byYear": {
+      "2015": 122000,
+      "2020": 115000
+    },
+    "latest": 115000,
+    "highest": 122000,
+    "highestYear": "2015",
+    "afterTax": {
+      "2015": 100000,
+      "2020": 96000
+    },
+    "geo": "Division No. 10"
+  },
+  "1011": {
+    "byYear": {
+      "2015": 76000,
+      "2020": 77500
+    },
+    "latest": 77500,
+    "highest": 77500,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 68000,
+      "2020": 68500
+    },
+    "geo": "Division No. 11"
+  },
+  "1101": {
+    "byYear": {
+      "2015": 62800,
+      "2020": 68000
+    },
+    "latest": 68000,
+    "highest": 68000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 55200,
+      "2020": 59600
+    },
+    "geo": "Kings"
+  },
+  "1102": {
+    "byYear": {
+      "2015": 69000,
+      "2020": 77000
+    },
+    "latest": 77000,
+    "highest": 77000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 59600,
+      "2020": 67000
+    },
+    "geo": "Queens"
+  },
+  "1103": {
+    "byYear": {
+      "2015": 63200,
+      "2020": 69500
+    },
+    "latest": 69500,
+    "highest": 69500,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 55600,
+      "2020": 61200
+    },
+    "geo": "Prince"
+  },
+  "1201": {
+    "byYear": {
+      "2015": 62400,
+      "2020": 62800
+    },
+    "latest": 62800,
+    "highest": 62800,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 54400,
+      "2020": 56000
+    },
+    "geo": "Shelburne"
+  },
+  "1202": {
+    "byYear": {
+      "2015": 58400,
+      "2020": 62400
+    },
+    "latest": 62400,
+    "highest": 62400,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 52400,
+      "2020": 55600
+    },
+    "geo": "Yarmouth"
+  },
+  "1203": {
+    "byYear": {
+      "2015": 52000,
+      "2020": 55600
+    },
+    "latest": 55600,
+    "highest": 55600,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 47200,
+      "2020": 50400
+    },
+    "geo": "Digby"
+  },
+  "1204": {
+    "byYear": {
+      "2015": 51600,
+      "2020": 56800
+    },
+    "latest": 56800,
+    "highest": 56800,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 47200,
+      "2020": 52000
+    },
+    "geo": "Queens"
+  },
+  "1205": {
+    "byYear": {
+      "2015": 52000,
+      "2020": 56800
+    },
+    "latest": 56800,
+    "highest": 56800,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 47200,
+      "2020": 51600
+    },
+    "geo": "Annapolis"
+  },
+  "1206": {
+    "byYear": {
+      "2015": 59200,
+      "2020": 65500
+    },
+    "latest": 65500,
+    "highest": 65500,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 52800,
+      "2020": 58000
+    },
+    "geo": "Lunenburg"
+  },
+  "1207": {
+    "byYear": {
+      "2015": 62400,
+      "2020": 68000
+    },
+    "latest": 68000,
+    "highest": 68000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 55200,
+      "2020": 60000
+    },
+    "geo": "Kings"
+  },
+  "1208": {
+    "byYear": {
+      "2015": 70500,
+      "2020": 76500
+    },
+    "latest": 76500,
+    "highest": 76500,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 60800,
+      "2020": 66000
+    },
+    "geo": "Hants"
+  },
+  "1209": {
+    "byYear": {
+      "2015": 75000,
+      "2020": 81000
+    },
+    "latest": 81000,
+    "highest": 81000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 64000,
+      "2020": 69500
+    },
+    "geo": "Halifax"
+  },
+  "1210": {
+    "byYear": {
+      "2015": 60000,
+      "2020": 66000
+    },
+    "latest": 66000,
+    "highest": 66000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 53200,
+      "2020": 58400
+    },
+    "geo": "Colchester"
+  },
+  "1211": {
+    "byYear": {
+      "2015": 54000,
+      "2020": 58800
+    },
+    "latest": 58800,
+    "highest": 58800,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 48800,
+      "2020": 52800
+    },
+    "geo": "Cumberland"
+  },
+  "1212": {
+    "byYear": {
+      "2015": 60800,
+      "2020": 64000
+    },
+    "latest": 64000,
+    "highest": 64000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 53600,
+      "2020": 57200
+    },
+    "geo": "Pictou"
+  },
+  "1213": {
+    "byYear": {
+      "2015": 53200,
+      "2020": 56000
+    },
+    "latest": 56000,
+    "highest": 56000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 48800,
+      "2020": 50800
+    },
+    "geo": "Guysborough"
+  },
+  "1214": {
+    "byYear": {
+      "2015": 70000,
+      "2020": 71500
+    },
+    "latest": 71500,
+    "highest": 71500,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 60800,
+      "2020": 62400
+    },
+    "geo": "Antigonish"
+  },
+  "1215": {
+    "byYear": {
+      "2015": 63200,
+      "2020": 66000
+    },
+    "latest": 66000,
+    "highest": 66000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 56000,
+      "2020": 59200
+    },
+    "geo": "Inverness"
+  },
+  "1216": {
+    "byYear": {
+      "2015": 57600,
+      "2020": 60800
+    },
+    "latest": 60800,
+    "highest": 60800,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 51600,
+      "2020": 54800
+    },
+    "geo": "Richmond"
+  },
+  "1217": {
+    "byYear": {
+      "2015": 57200,
+      "2020": 62000
+    },
+    "latest": 62000,
+    "highest": 62000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 51600,
+      "2020": 55600
+    },
+    "geo": "Cape Breton"
+  },
+  "1218": {
+    "byYear": {
+      "2015": 61600,
+      "2020": 67500
+    },
+    "latest": 67500,
+    "highest": 67500,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 54800,
+      "2020": 60000
+    },
+    "geo": "Victoria"
+  },
+  "1301": {
+    "byYear": {
+      "2015": 57600,
+      "2020": 64000
+    },
+    "latest": 64000,
+    "highest": 64000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 51600,
+      "2020": 56800
+    },
+    "geo": "Saint John"
+  },
+  "1302": {
+    "byYear": {
+      "2015": 60400,
+      "2020": 67500
+    },
+    "latest": 67500,
+    "highest": 67500,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 54000,
+      "2020": 60000
+    },
+    "geo": "Charlotte"
+  },
+  "1303": {
+    "byYear": {
+      "2015": 77500,
+      "2020": 85000
+    },
+    "latest": 85000,
+    "highest": 85000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 66500,
+      "2020": 74000
+    },
+    "geo": "Sunbury"
+  },
+  "1304": {
+    "byYear": {
+      "2015": 52400,
+      "2020": 59600
+    },
+    "latest": 59600,
+    "highest": 59600,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 48400,
+      "2020": 53600
+    },
+    "geo": "Queens"
+  },
+  "1305": {
+    "byYear": {
+      "2015": 83000,
+      "2020": 87000
+    },
+    "latest": 87000,
+    "highest": 87000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 71000,
+      "2020": 75000
+    },
+    "geo": "Kings"
+  },
+  "1306": {
+    "byYear": {
+      "2015": 72000,
+      "2020": 77500
+    },
+    "latest": 77500,
+    "highest": 77500,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 63200,
+      "2020": 68000
+    },
+    "geo": "Albert"
+  },
+  "1307": {
+    "byYear": {
+      "2015": 67000,
+      "2020": 73500
+    },
+    "latest": 73500,
+    "highest": 73500,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 58800,
+      "2020": 64500
+    },
+    "geo": "Westmorland"
+  },
+  "1308": {
+    "byYear": {
+      "2015": 58400,
+      "2020": 66500
+    },
+    "latest": 66500,
+    "highest": 66500,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 53200,
+      "2020": 59600
+    },
+    "geo": "Kent"
+  },
+  "1309": {
+    "byYear": {
+      "2015": 59600,
+      "2020": 64000
+    },
+    "latest": 64000,
+    "highest": 64000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 54000,
+      "2020": 57600
+    },
+    "geo": "Northumberland"
+  },
+  "1310": {
+    "byYear": {
+      "2015": 70500,
+      "2020": 77500
+    },
+    "latest": 77500,
+    "highest": 77500,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 61600,
+      "2020": 68000
+    },
+    "geo": "York"
+  },
+  "1311": {
+    "byYear": {
+      "2015": 60400,
+      "2020": 66000
+    },
+    "latest": 66000,
+    "highest": 66000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 54400,
+      "2020": 59600
+    },
+    "geo": "Carleton"
+  },
+  "1312": {
+    "byYear": {
+      "2015": 53200,
+      "2020": 59600
+    },
+    "latest": 59600,
+    "highest": 59600,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 48800,
+      "2020": 54000
+    },
+    "geo": "Victoria"
+  },
+  "1313": {
+    "byYear": {
+      "2015": 57600,
+      "2020": 62400
+    },
+    "latest": 62400,
+    "highest": 62400,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 51600,
+      "2020": 55600
+    },
+    "geo": "Madawaska"
+  },
+  "1314": {
+    "byYear": {
+      "2015": 53600,
+      "2020": 57200
+    },
+    "latest": 57200,
+    "highest": 57200,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 48800,
+      "2020": 52000
+    },
+    "geo": "Restigouche"
+  },
+  "1315": {
+    "byYear": {
+      "2015": 57200,
+      "2020": 60800
+    },
+    "latest": 60800,
+    "highest": 60800,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 51600,
+      "2020": 54800
+    },
+    "geo": "Gloucester"
+  },
+  "2401": {
+    "byYear": {
+      "2015": 66500,
+      "2020": 75500
+    },
+    "latest": 75500,
+    "highest": 75500,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 58400,
+      "2020": 66000
+    },
+    "geo": "Communaut\u00e9 maritime des \u00celes-de-la-Madeleine"
+  },
+  "2402": {
+    "byYear": {
+      "2015": 52000,
+      "2020": 59600
+    },
+    "latest": 59600,
+    "highest": 59600,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 47600,
+      "2020": 54000
+    },
+    "geo": "Le Rocher-Perc\u00e9"
+  },
+  "2403": {
+    "byYear": {
+      "2015": 62400,
+      "2020": 69500
+    },
+    "latest": 69500,
+    "highest": 69500,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 55200,
+      "2020": 60800
+    },
+    "geo": "La C\u00f4te-de-Gasp\u00e9"
+  },
+  "2404": {
+    "byYear": {
+      "2015": 48800,
+      "2020": 52800
+    },
+    "latest": 52800,
+    "highest": 52800,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 44800,
+      "2020": 48000
+    },
+    "geo": "La Haute-Gasp\u00e9sie"
+  },
+  "2405": {
+    "byYear": {
+      "2015": 57600,
+      "2020": 62400
+    },
+    "latest": 62400,
+    "highest": 62400,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 51600,
+      "2020": 56000
+    },
+    "geo": "Bonaventure"
+  },
+  "2406": {
+    "byYear": {
+      "2015": 52400,
+      "2020": 60800
+    },
+    "latest": 60800,
+    "highest": 60800,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 48000,
+      "2020": 54800
+    },
+    "geo": "Avignon"
+  },
+  "2407": {
+    "byYear": {
+      "2015": 51600,
+      "2020": 56800
+    },
+    "latest": 56800,
+    "highest": 56800,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 46400,
+      "2020": 51200
+    },
+    "geo": "La Matap\u00e9dia"
+  },
+  "2408": {
+    "byYear": {
+      "2015": 51600,
+      "2020": 56400
+    },
+    "latest": 56400,
+    "highest": 56400,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 46400,
+      "2020": 50400
+    },
+    "geo": "La Matanie"
+  },
+  "2409": {
+    "byYear": {
+      "2015": 53200,
+      "2020": 57600
+    },
+    "latest": 57600,
+    "highest": 57600,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 47600,
+      "2020": 51600
+    },
+    "geo": "La Mitis"
+  },
+  "2410": {
+    "byYear": {
+      "2015": 61600,
+      "2020": 66000
+    },
+    "latest": 66000,
+    "highest": 66000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 53600,
+      "2020": 58000
+    },
+    "geo": "Rimouski-Neigette"
+  },
+  "2411": {
+    "byYear": {
+      "2015": 48400,
+      "2020": 53600
+    },
+    "latest": 53600,
+    "highest": 53600,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 44000,
+      "2020": 48800
+    },
+    "geo": "Les Basques"
+  },
+  "2412": {
+    "byYear": {
+      "2015": 60400,
+      "2020": 66000
+    },
+    "latest": 66000,
+    "highest": 66000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 53600,
+      "2020": 57600
+    },
+    "geo": "Rivi\u00e8re-du-Loup"
+  },
+  "2413": {
+    "byYear": {
+      "2015": 53200,
+      "2020": 57600
+    },
+    "latest": 57600,
+    "highest": 57600,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 48400,
+      "2020": 52400
+    },
+    "geo": "T\u00e9miscouata"
+  },
+  "2414": {
+    "byYear": {
+      "2015": 59200,
+      "2020": 64000
+    },
+    "latest": 64000,
+    "highest": 64000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 52800,
+      "2020": 56800
+    },
+    "geo": "Kamouraska"
+  },
+  "2415": {
+    "byYear": {
+      "2015": 60400,
+      "2020": 64500
+    },
+    "latest": 64500,
+    "highest": 64500,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 53200,
+      "2020": 57200
+    },
+    "geo": "Charlevoix-Est"
+  },
+  "2416": {
+    "byYear": {
+      "2015": 61600,
+      "2020": 68000
+    },
+    "latest": 68000,
+    "highest": 68000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 54800,
+      "2020": 59200
+    },
+    "geo": "Charlevoix"
+  },
+  "2417": {
+    "byYear": {
+      "2015": 56400,
+      "2020": 61200
+    },
+    "latest": 61200,
+    "highest": 61200,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 50000,
+      "2020": 54400
+    },
+    "geo": "L'Islet"
+  },
+  "2418": {
+    "byYear": {
+      "2015": 53600,
+      "2020": 58400
+    },
+    "latest": 58400,
+    "highest": 58400,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 48000,
+      "2020": 51600
+    },
+    "geo": "Montmagny"
+  },
+  "2419": {
+    "byYear": {
+      "2015": 67000,
+      "2020": 74000
+    },
+    "latest": 74000,
+    "highest": 74000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 58800,
+      "2020": 65000
+    },
+    "geo": "Bellechasse"
+  },
+  "2420": {
+    "byYear": {
+      "2015": 84000,
+      "2020": 89000
+    },
+    "latest": 89000,
+    "highest": 89000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 71500,
+      "2020": 74500
+    },
+    "geo": "L'\u00cele-d'Orl\u00e9ans"
+  },
+  "2421": {
+    "byYear": {
+      "2015": 77000,
+      "2020": 84000
+    },
+    "latest": 84000,
+    "highest": 84000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 66000,
+      "2020": 72000
+    },
+    "geo": "La C\u00f4te-de-Beaupr\u00e9"
+  },
+  "2422": {
+    "byYear": {
+      "2015": 98000,
+      "2020": 109000
+    },
+    "latest": 109000,
+    "highest": 109000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 82000,
+      "2020": 90000
+    },
+    "geo": "La Jacques-Cartier"
+  },
+  "2423": {
+    "byYear": {
+      "2015": 66000,
+      "2020": 72000
+    },
+    "latest": 72000,
+    "highest": 72000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 56800,
+      "2020": 61600
+    },
+    "geo": "Qu\u00e9bec"
+  },
+  "2425": {
+    "byYear": {
+      "2015": 80000,
+      "2020": 84000
+    },
+    "latest": 84000,
+    "highest": 84000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 68000,
+      "2020": 71000
+    },
+    "geo": "L\u00e9vis"
+  },
+  "2426": {
+    "byYear": {
+      "2015": 73500,
+      "2020": 82000
+    },
+    "latest": 82000,
+    "highest": 82000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 63600,
+      "2020": 71500
+    },
+    "geo": "La Nouvelle-Beauce"
+  },
+  "2427": {
+    "byYear": {
+      "2015": 61200,
+      "2020": 68000
+    },
+    "latest": 68000,
+    "highest": 68000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 54400,
+      "2020": 60000
+    },
+    "geo": "Robert-Cliche"
+  },
+  "2428": {
+    "byYear": {
+      "2015": 54800,
+      "2020": 60800
+    },
+    "latest": 60800,
+    "highest": 60800,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 49200,
+      "2020": 54400
+    },
+    "geo": "Les Etchemins"
+  },
+  "2429": {
+    "byYear": {
+      "2015": 60000,
+      "2020": 65500
+    },
+    "latest": 65500,
+    "highest": 65500,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 53200,
+      "2020": 58000
+    },
+    "geo": "Beauce-Sartigan"
+  },
+  "2430": {
+    "byYear": {
+      "2015": 55600,
+      "2020": 60000
+    },
+    "latest": 60000,
+    "highest": 60000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 50000,
+      "2020": 53200
+    },
+    "geo": "Le Granit"
+  },
+  "2431": {
+    "byYear": {
+      "2015": 53200,
+      "2020": 58800
+    },
+    "latest": 58800,
+    "highest": 58800,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 48000,
+      "2020": 52400
+    },
+    "geo": "Les Appalaches"
+  },
+  "2432": {
+    "byYear": {
+      "2015": 54800,
+      "2020": 60800
+    },
+    "latest": 60800,
+    "highest": 60800,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 49200,
+      "2020": 54000
+    },
+    "geo": "L'\u00c9rable"
+  },
+  "2433": {
+    "byYear": {
+      "2015": 66000,
+      "2020": 74000
+    },
+    "latest": 74000,
+    "highest": 74000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 58000,
+      "2020": 64500
+    },
+    "geo": "Lotbini\u00e8re"
+  },
+  "2434": {
+    "byYear": {
+      "2015": 65500,
+      "2020": 72500
+    },
+    "latest": 72500,
+    "highest": 72500,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 56800,
+      "2020": 63200
+    },
+    "geo": "Portneuf"
+  },
+  "2435": {
+    "byYear": {
+      "2015": 48800,
+      "2020": 54400
+    },
+    "latest": 54400,
+    "highest": 54400,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 44400,
+      "2020": 49200
+    },
+    "geo": "M\u00e9kinac"
+  },
+  "2436": {
+    "byYear": {
+      "2015": 48400,
+      "2020": 53600
+    },
+    "latest": 53600,
+    "highest": 53600,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 43600,
+      "2020": 48400
+    },
+    "geo": "Shawinigan"
+  },
+  "2437": {
+    "byYear": {
+      "2015": 55600,
+      "2020": 61200
+    },
+    "latest": 61200,
+    "highest": 61200,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 49200,
+      "2020": 54400
+    },
+    "geo": "Francheville"
+  },
+  "2438": {
+    "byYear": {
+      "2015": 59200,
+      "2020": 68000
+    },
+    "latest": 68000,
+    "highest": 68000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 52800,
+      "2020": 59200
+    },
+    "geo": "B\u00e9cancour"
+  },
+  "2439": {
+    "byYear": {
+      "2015": 58000,
+      "2020": 65000
+    },
+    "latest": 65000,
+    "highest": 65000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 51200,
+      "2020": 57200
+    },
+    "geo": "Arthabaska"
+  },
+  "2440": {
+    "byYear": {
+      "2015": 49200,
+      "2020": 54800
+    },
+    "latest": 54800,
+    "highest": 54800,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 45600,
+      "2020": 49600
+    },
+    "geo": "Les Sources"
+  },
+  "2441": {
+    "byYear": {
+      "2015": 56400,
+      "2020": 65500
+    },
+    "latest": 65500,
+    "highest": 65500,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 50800,
+      "2020": 58400
+    },
+    "geo": "Le Haut-Saint-Fran\u00e7ois"
+  },
+  "2442": {
+    "byYear": {
+      "2015": 65500,
+      "2020": 72500
+    },
+    "latest": 72500,
+    "highest": 72500,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 57200,
+      "2020": 63200
+    },
+    "geo": "Le Val-Saint-Fran\u00e7ois"
+  },
+  "2443": {
+    "byYear": {
+      "2015": 56000,
+      "2020": 62400
+    },
+    "latest": 62400,
+    "highest": 62400,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 49600,
+      "2020": 55200
+    },
+    "geo": "Sherbrooke"
+  },
+  "2444": {
+    "byYear": {
+      "2015": 58400,
+      "2020": 67000
+    },
+    "latest": 67000,
+    "highest": 67000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 52400,
+      "2020": 59600
+    },
+    "geo": "Coaticook"
+  },
+  "2445": {
+    "byYear": {
+      "2015": 62800,
+      "2020": 71500
+    },
+    "latest": 71500,
+    "highest": 71500,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 54800,
+      "2020": 61600
+    },
+    "geo": "Memphr\u00e9magog"
+  },
+  "2446": {
+    "byYear": {
+      "2015": 62400,
+      "2020": 71500
+    },
+    "latest": 71500,
+    "highest": 71500,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 54800,
+      "2020": 62000
+    },
+    "geo": "Brome-Missisquoi"
+  },
+  "2447": {
+    "byYear": {
+      "2015": 60000,
+      "2020": 66500
+    },
+    "latest": 66500,
+    "highest": 66500,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 52800,
+      "2020": 58800
+    },
+    "geo": "La Haute-Yamaska"
+  },
+  "2448": {
+    "byYear": {
+      "2015": 55600,
+      "2020": 62400
+    },
+    "latest": 62400,
+    "highest": 62400,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 50000,
+      "2020": 56000
+    },
+    "geo": "Acton"
+  },
+  "2449": {
+    "byYear": {
+      "2015": 56800,
+      "2020": 64000
+    },
+    "latest": 64000,
+    "highest": 64000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 50800,
+      "2020": 56400
+    },
+    "geo": "Drummond"
+  },
+  "2450": {
+    "byYear": {
+      "2015": 57600,
+      "2020": 64500
+    },
+    "latest": 64500,
+    "highest": 64500,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 51600,
+      "2020": 56800
+    },
+    "geo": "Nicolet-Yamaska"
+  },
+  "2451": {
+    "byYear": {
+      "2015": 54800,
+      "2020": 61600
+    },
+    "latest": 61600,
+    "highest": 61600,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 49200,
+      "2020": 55200
+    },
+    "geo": "Maskinong\u00e9"
+  },
+  "2452": {
+    "byYear": {
+      "2015": 59600,
+      "2020": 67000
+    },
+    "latest": 67000,
+    "highest": 67000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 53200,
+      "2020": 59200
+    },
+    "geo": "D'Autray"
+  },
+  "2453": {
+    "byYear": {
+      "2015": 57200,
+      "2020": 63600
+    },
+    "latest": 63600,
+    "highest": 63600,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 50800,
+      "2020": 56400
+    },
+    "geo": "Pierre-De Saurel"
+  },
+  "2454": {
+    "byYear": {
+      "2015": 60400,
+      "2020": 67500
+    },
+    "latest": 67500,
+    "highest": 67500,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 53200,
+      "2020": 59200
+    },
+    "geo": "Les Maskoutains"
+  },
+  "2455": {
+    "byYear": {
+      "2015": 70500,
+      "2020": 78000
+    },
+    "latest": 78000,
+    "highest": 78000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 60800,
+      "2020": 67500
+    },
+    "geo": "Rouville"
+  },
+  "2456": {
+    "byYear": {
+      "2015": 67000,
+      "2020": 75500
+    },
+    "latest": 75500,
+    "highest": 75500,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 58000,
+      "2020": 65500
+    },
+    "geo": "Le Haut-Richelieu"
+  },
+  "2457": {
+    "byYear": {
+      "2015": 92000,
+      "2020": 100000
+    },
+    "latest": 100000,
+    "highest": 100000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 76500,
+      "2020": 83000
+    },
+    "geo": "La Vall\u00e9e-du-Richelieu"
+  },
+  "2458": {
+    "byYear": {
+      "2015": 72500,
+      "2020": 79500
+    },
+    "latest": 79500,
+    "highest": 79500,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 62000,
+      "2020": 68500
+    },
+    "geo": "Longueuil"
+  },
+  "2459": {
+    "byYear": {
+      "2015": 91000,
+      "2020": 98000
+    },
+    "latest": 98000,
+    "highest": 98000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 76000,
+      "2020": 82000
+    },
+    "geo": "Marguerite-D'Youville"
+  },
+  "2460": {
+    "byYear": {
+      "2015": 81000,
+      "2020": 87000
+    },
+    "latest": 87000,
+    "highest": 87000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 68500,
+      "2020": 75000
+    },
+    "geo": "L'Assomption"
+  },
+  "2461": {
+    "byYear": {
+      "2015": 58000,
+      "2020": 64500
+    },
+    "latest": 64500,
+    "highest": 64500,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 51600,
+      "2020": 57200
+    },
+    "geo": "Joliette"
+  },
+  "2462": {
+    "byYear": {
+      "2015": 53600,
+      "2020": 62000
+    },
+    "latest": 62000,
+    "highest": 62000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 48400,
+      "2020": 54800
+    },
+    "geo": "Matawinie"
+  },
+  "2463": {
+    "byYear": {
+      "2015": 62800,
+      "2020": 74000
+    },
+    "latest": 74000,
+    "highest": 74000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 55200,
+      "2020": 65000
+    },
+    "geo": "Montcalm"
+  },
+  "2464": {
+    "byYear": {
+      "2015": 85000,
+      "2020": 94000
+    },
+    "latest": 94000,
+    "highest": 94000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 72000,
+      "2020": 80000
+    },
+    "geo": "Les Moulins"
+  },
+  "2465": {
+    "byYear": {
+      "2015": 76000,
+      "2020": 85000
+    },
+    "latest": 85000,
+    "highest": 85000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 65500,
+      "2020": 73500
+    },
+    "geo": "Laval"
+  },
+  "2466": {
+    "byYear": {
+      "2015": 56800,
+      "2020": 66000
+    },
+    "latest": 66000,
+    "highest": 66000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 50400,
+      "2020": 58000
+    },
+    "geo": "Montr\u00e9al"
+  },
+  "2467": {
+    "byYear": {
+      "2015": 85000,
+      "2020": 92000
+    },
+    "latest": 92000,
+    "highest": 92000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 72000,
+      "2020": 78000
+    },
+    "geo": "Roussillon"
+  },
+  "2468": {
+    "byYear": {
+      "2015": 69500,
+      "2020": 81000
+    },
+    "latest": 81000,
+    "highest": 81000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 60800,
+      "2020": 69500
+    },
+    "geo": "Les Jardins-de-Napierville"
+  },
+  "2469": {
+    "byYear": {
+      "2015": 54800,
+      "2020": 63600
+    },
+    "latest": 63600,
+    "highest": 63600,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 50000,
+      "2020": 56400
+    },
+    "geo": "Le Haut-Saint-Laurent"
+  },
+  "2470": {
+    "byYear": {
+      "2015": 58800,
+      "2020": 66500
+    },
+    "latest": 66500,
+    "highest": 66500,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 52000,
+      "2020": 58400
+    },
+    "geo": "Beauharnois-Salaberry"
+  },
+  "2471": {
+    "byYear": {
+      "2015": 85000,
+      "2020": 93000
+    },
+    "latest": 93000,
+    "highest": 93000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 72000,
+      "2020": 78500
+    },
+    "geo": "Vaudreuil-Soulanges"
+  },
+  "2472": {
+    "byYear": {
+      "2015": 77000,
+      "2020": 85000
+    },
+    "latest": 85000,
+    "highest": 85000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 65500,
+      "2020": 72500
+    },
+    "geo": "Deux-Montagnes"
+  },
+  "2473": {
+    "byYear": {
+      "2015": 84000,
+      "2020": 91000
+    },
+    "latest": 91000,
+    "highest": 91000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 71000,
+      "2020": 77000
+    },
+    "geo": "Th\u00e9r\u00e8se-De Blainville"
+  },
+  "2474": {
+    "byYear": {
+      "2015": 82000,
+      "2020": 90000
+    },
+    "latest": 90000,
+    "highest": 90000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 69000,
+      "2020": 76000
+    },
+    "geo": "Mirabel"
+  },
+  "2475": {
+    "byYear": {
+      "2015": 64500,
+      "2020": 73000
+    },
+    "latest": 73000,
+    "highest": 73000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 56000,
+      "2020": 63200
+    },
+    "geo": "La Rivi\u00e8re-du-Nord"
+  },
+  "2476": {
+    "byYear": {
+      "2015": 54400,
+      "2020": 62800
+    },
+    "latest": 62800,
+    "highest": 62800,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 49200,
+      "2020": 55600
+    },
+    "geo": "Argenteuil"
+  },
+  "2477": {
+    "byYear": {
+      "2015": 63600,
+      "2020": 72500
+    },
+    "latest": 72500,
+    "highest": 72500,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 54800,
+      "2020": 62400
+    },
+    "geo": "Les Pays-d'en-Haut"
+  },
+  "2478": {
+    "byYear": {
+      "2015": 54800,
+      "2020": 63200
+    },
+    "latest": 63200,
+    "highest": 63200,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 48800,
+      "2020": 55600
+    },
+    "geo": "Les Laurentides"
+  },
+  "2479": {
+    "byYear": {
+      "2015": 50800,
+      "2020": 56800
+    },
+    "latest": 56800,
+    "highest": 56800,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 46000,
+      "2020": 50800
+    },
+    "geo": "Antoine-Labelle"
+  },
+  "2480": {
+    "byYear": {
+      "2015": 55200,
+      "2020": 62800
+    },
+    "latest": 62800,
+    "highest": 62800,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 49600,
+      "2020": 56000
+    },
+    "geo": "Papineau"
+  },
+  "2481": {
+    "byYear": {
+      "2015": 74500,
+      "2020": 82000
+    },
+    "latest": 82000,
+    "highest": 82000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 62800,
+      "2020": 69500
+    },
+    "geo": "Gatineau"
+  },
+  "2482": {
+    "byYear": {
+      "2015": 98000,
+      "2020": 110000
+    },
+    "latest": 110000,
+    "highest": 110000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 81000,
+      "2020": 91000
+    },
+    "geo": "Les Collines-de-l'Outaouais"
+  },
+  "2483": {
+    "byYear": {
+      "2015": 50000,
+      "2020": 58400
+    },
+    "latest": 58400,
+    "highest": 58400,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 45200,
+      "2020": 52000
+    },
+    "geo": "La Vall\u00e9e-de-la-Gatineau"
+  },
+  "2484": {
+    "byYear": {
+      "2015": 54800,
+      "2020": 60800
+    },
+    "latest": 60800,
+    "highest": 60800,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 49600,
+      "2020": 54800
+    },
+    "geo": "Pontiac"
+  },
+  "2485": {
+    "byYear": {
+      "2015": 60000,
+      "2020": 65500
+    },
+    "latest": 65500,
+    "highest": 65500,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 52800,
+      "2020": 58000
+    },
+    "geo": "T\u00e9miscamingue"
+  },
+  "2486": {
+    "byYear": {
+      "2015": 68000,
+      "2020": 76000
+    },
+    "latest": 76000,
+    "highest": 76000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 58400,
+      "2020": 64500
+    },
+    "geo": "Rouyn-Noranda"
+  },
+  "2487": {
+    "byYear": {
+      "2015": 61600,
+      "2020": 67500
+    },
+    "latest": 67500,
+    "highest": 67500,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 54400,
+      "2020": 59200
+    },
+    "geo": "Abitibi-Ouest"
+  },
+  "2488": {
+    "byYear": {
+      "2015": 69500,
+      "2020": 76000
+    },
+    "latest": 76000,
+    "highest": 76000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 60000,
+      "2020": 65500
+    },
+    "geo": "Abitibi"
+  },
+  "2489": {
+    "byYear": {
+      "2015": 67500,
+      "2020": 73500
+    },
+    "latest": 73500,
+    "highest": 73500,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 58400,
+      "2020": 63600
+    },
+    "geo": "La Vall\u00e9e-de-l'Or"
+  },
+  "2490": {
+    "byYear": {
+      "2015": 55600,
+      "2020": 61600
+    },
+    "latest": 61600,
+    "highest": 61600,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 50000,
+      "2020": 55200
+    },
+    "geo": "La Tuque"
+  },
+  "2491": {
+    "byYear": {
+      "2015": 59200,
+      "2020": 65000
+    },
+    "latest": 65000,
+    "highest": 65000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 52400,
+      "2020": 57600
+    },
+    "geo": "Le Domaine-du-Roy"
+  },
+  "2492": {
+    "byYear": {
+      "2015": 58800,
+      "2020": 65000
+    },
+    "latest": 65000,
+    "highest": 65000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 52000,
+      "2020": 57200
+    },
+    "geo": "Maria-Chapdelaine"
+  },
+  "2493": {
+    "byYear": {
+      "2015": 62800,
+      "2020": 69500
+    },
+    "latest": 69500,
+    "highest": 69500,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 55200,
+      "2020": 61200
+    },
+    "geo": "Lac-Saint-Jean-Est"
+  },
+  "2494": {
+    "byYear": {
+      "2015": 64000,
+      "2020": 70000
+    },
+    "latest": 70000,
+    "highest": 70000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 56000,
+      "2020": 61200
+    },
+    "geo": "Le Saguenay-et-son-Fjord"
+  },
+  "2495": {
+    "byYear": {
+      "2015": 56000,
+      "2020": 60400
+    },
+    "latest": 60400,
+    "highest": 60400,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 50400,
+      "2020": 54000
+    },
+    "geo": "La Haute-C\u00f4te-Nord"
+  },
+  "2496": {
+    "byYear": {
+      "2015": 69500,
+      "2020": 73500
+    },
+    "latest": 73500,
+    "highest": 73500,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 59600,
+      "2020": 63600
+    },
+    "geo": "Manicouagan"
+  },
+  "2497": {
+    "byYear": {
+      "2015": 78500,
+      "2020": 84000
+    },
+    "latest": 84000,
+    "highest": 84000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 67000,
+      "2020": 72000
+    },
+    "geo": "Sept-Rivi\u00e8res--Caniapiscau"
+  },
+  "2498": {
+    "byYear": {
+      "2015": 76000,
+      "2020": 83000
+    },
+    "latest": 83000,
+    "highest": 83000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 66500,
+      "2020": 72500
+    },
+    "geo": "Minganie--Le Golfe-du-Saint-Laurent"
+  },
+  "2499": {
+    "byYear": {
+      "2015": 89000,
+      "2020": 96000
+    },
+    "latest": 96000,
+    "highest": 96000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 77500,
+      "2020": 85000
+    },
+    "geo": "Nord-du-Qu\u00e9bec"
+  },
+  "3501": {
+    "byYear": {
+      "2015": 64500,
+      "2020": 73500
+    },
+    "latest": 73500,
+    "highest": 73500,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 58000,
+      "2020": 66000
+    },
+    "geo": "Stormont, Dundas and Glengarry"
+  },
+  "3502": {
+    "byYear": {
+      "2015": 85000,
+      "2020": 95000
+    },
+    "latest": 95000,
+    "highest": 95000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 74000,
+      "2020": 83000
+    },
+    "geo": "Prescott and Russell"
+  },
+  "3506": {
+    "byYear": {
+      "2015": 93000,
+      "2020": 102000
+    },
+    "latest": 102000,
+    "highest": 102000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 80000,
+      "2020": 88000
+    },
+    "geo": "Ottawa"
+  },
+  "3507": {
+    "byYear": {
+      "2015": 74000,
+      "2020": 82000
+    },
+    "latest": 82000,
+    "highest": 82000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 65500,
+      "2020": 72500
+    },
+    "geo": "Leeds and Grenville"
+  },
+  "3509": {
+    "byYear": {
+      "2015": 77500,
+      "2020": 88000
+    },
+    "latest": 88000,
+    "highest": 88000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 68000,
+      "2020": 77000
+    },
+    "geo": "Lanark"
+  },
+  "3510": {
+    "byYear": {
+      "2015": 75000,
+      "2020": 81000
+    },
+    "latest": 81000,
+    "highest": 81000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 66000,
+      "2020": 72000
+    },
+    "geo": "Frontenac"
+  },
+  "3511": {
+    "byYear": {
+      "2015": 77500,
+      "2020": 85000
+    },
+    "latest": 85000,
+    "highest": 85000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 68500,
+      "2020": 75500
+    },
+    "geo": "Lennox and Addington"
+  },
+  "3512": {
+    "byYear": {
+      "2015": 66000,
+      "2020": 75000
+    },
+    "latest": 75000,
+    "highest": 75000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 59600,
+      "2020": 67500
+    },
+    "geo": "Hastings"
+  },
+  "3513": {
+    "byYear": {
+      "2015": 71500,
+      "2020": 81000
+    },
+    "latest": 81000,
+    "highest": 81000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 64000,
+      "2020": 72000
+    },
+    "geo": "Prince Edward"
+  },
+  "3514": {
+    "byYear": {
+      "2015": 76000,
+      "2020": 84000
+    },
+    "latest": 84000,
+    "highest": 84000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 67500,
+      "2020": 74500
+    },
+    "geo": "Northumberland"
+  },
+  "3515": {
+    "byYear": {
+      "2015": 69500,
+      "2020": 78500
+    },
+    "latest": 78500,
+    "highest": 78500,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 62400,
+      "2020": 70500
+    },
+    "geo": "Peterborough"
+  },
+  "3516": {
+    "byYear": {
+      "2015": 72500,
+      "2020": 82000
+    },
+    "latest": 82000,
+    "highest": 82000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 64500,
+      "2020": 72500
+    },
+    "geo": "Kawartha Lakes"
+  },
+  "3518": {
+    "byYear": {
+      "2015": 97000,
+      "2020": 107000
+    },
+    "latest": 107000,
+    "highest": 107000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 84000,
+      "2020": 93000
+    },
+    "geo": "Durham"
+  },
+  "3519": {
+    "byYear": {
+      "2015": 104000,
+      "2020": 112000
+    },
+    "latest": 112000,
+    "highest": 112000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 90000,
+      "2020": 97000
+    },
+    "geo": "York"
+  },
+  "3520": {
+    "byYear": {
+      "2015": 71000,
+      "2020": 84000
+    },
+    "latest": 84000,
+    "highest": 84000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 63200,
+      "2020": 74000
+    },
+    "geo": "Toronto"
+  },
+  "3521": {
+    "byYear": {
+      "2015": 93000,
+      "2020": 107000
+    },
+    "latest": 107000,
+    "highest": 107000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 82000,
+      "2020": 94000
+    },
+    "geo": "Peel"
+  },
+  "3522": {
+    "byYear": {
+      "2015": 97000,
+      "2020": 108000
+    },
+    "latest": 108000,
+    "highest": 108000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 84000,
+      "2020": 93000
+    },
+    "geo": "Dufferin"
+  },
+  "3523": {
+    "byYear": {
+      "2015": 88000,
+      "2020": 97000
+    },
+    "latest": 97000,
+    "highest": 97000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 76500,
+      "2020": 85000
+    },
+    "geo": "Wellington"
+  },
+  "3524": {
+    "byYear": {
+      "2015": 111000,
+      "2020": 121000
+    },
+    "latest": 121000,
+    "highest": 121000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 94000,
+      "2020": 103000
+    },
+    "geo": "Halton"
+  },
+  "3525": {
+    "byYear": {
+      "2015": 74500,
+      "2020": 86000
+    },
+    "latest": 86000,
+    "highest": 86000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 66000,
+      "2020": 75500
+    },
+    "geo": "Hamilton"
+  },
+  "3526": {
+    "byYear": {
+      "2015": 70500,
+      "2020": 79000
+    },
+    "latest": 79000,
+    "highest": 79000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 63200,
+      "2020": 71000
+    },
+    "geo": "Niagara"
+  },
+  "3528": {
+    "byYear": {
+      "2015": 76500,
+      "2020": 86000
+    },
+    "latest": 86000,
+    "highest": 86000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 68000,
+      "2020": 75500
+    },
+    "geo": "Haldimand-Norfolk"
+  },
+  "3529": {
+    "byYear": {
+      "2015": 74500,
+      "2020": 85000
+    },
+    "latest": 85000,
+    "highest": 85000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 66000,
+      "2020": 75500
+    },
+    "geo": "Brant"
+  },
+  "3530": {
+    "byYear": {
+      "2015": 84000,
+      "2020": 92000
+    },
+    "latest": 92000,
+    "highest": 92000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 73500,
+      "2020": 81000
+    },
+    "geo": "Waterloo"
+  },
+  "3531": {
+    "byYear": {
+      "2015": 76000,
+      "2020": 84000
+    },
+    "latest": 84000,
+    "highest": 84000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 67500,
+      "2020": 74500
+    },
+    "geo": "Perth"
+  },
+  "3532": {
+    "byYear": {
+      "2015": 78500,
+      "2020": 87000
+    },
+    "latest": 87000,
+    "highest": 87000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 69000,
+      "2020": 76500
+    },
+    "geo": "Oxford"
+  },
+  "3534": {
+    "byYear": {
+      "2015": 72000,
+      "2020": 83000
+    },
+    "latest": 83000,
+    "highest": 83000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 64000,
+      "2020": 73500
+    },
+    "geo": "Elgin"
+  },
+  "3536": {
+    "byYear": {
+      "2015": 62800,
+      "2020": 71500
+    },
+    "latest": 71500,
+    "highest": 71500,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 56800,
+      "2020": 65000
+    },
+    "geo": "Chatham-Kent"
+  },
+  "3537": {
+    "byYear": {
+      "2015": 72000,
+      "2020": 82000
+    },
+    "latest": 82000,
+    "highest": 82000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 64000,
+      "2020": 73000
+    },
+    "geo": "Essex"
+  },
+  "3538": {
+    "byYear": {
+      "2015": 76000,
+      "2020": 83000
+    },
+    "latest": 83000,
+    "highest": 83000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 66500,
+      "2020": 73000
+    },
+    "geo": "Lambton"
+  },
+  "3539": {
+    "byYear": {
+      "2015": 70000,
+      "2020": 79500
+    },
+    "latest": 79500,
+    "highest": 79500,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 62400,
+      "2020": 71000
+    },
+    "geo": "Middlesex"
+  },
+  "3540": {
+    "byYear": {
+      "2015": 71500,
+      "2020": 78500
+    },
+    "latest": 78500,
+    "highest": 78500,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 63600,
+      "2020": 70000
+    },
+    "geo": "Huron"
+  },
+  "3541": {
+    "byYear": {
+      "2015": 77000,
+      "2020": 87000
+    },
+    "latest": 87000,
+    "highest": 87000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 68000,
+      "2020": 76000
+    },
+    "geo": "Bruce"
+  },
+  "3542": {
+    "byYear": {
+      "2015": 68000,
+      "2020": 78000
+    },
+    "latest": 78000,
+    "highest": 78000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 61200,
+      "2020": 70000
+    },
+    "geo": "Grey"
+  },
+  "3543": {
+    "byYear": {
+      "2015": 83000,
+      "2020": 93000
+    },
+    "latest": 93000,
+    "highest": 93000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 72500,
+      "2020": 82000
+    },
+    "geo": "Simcoe"
+  },
+  "3544": {
+    "byYear": {
+      "2015": 73500,
+      "2020": 83000
+    },
+    "latest": 83000,
+    "highest": 83000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 65000,
+      "2020": 73000
+    },
+    "geo": "Muskoka"
+  },
+  "3546": {
+    "byYear": {
+      "2015": 62800,
+      "2020": 73500
+    },
+    "latest": 73500,
+    "highest": 73500,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 56800,
+      "2020": 66000
+    },
+    "geo": "Haliburton"
+  },
+  "3547": {
+    "byYear": {
+      "2015": 73000,
+      "2020": 80000
+    },
+    "latest": 80000,
+    "highest": 80000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 64500,
+      "2020": 71500
+    },
+    "geo": "Renfrew"
+  },
+  "3548": {
+    "byYear": {
+      "2015": 65500,
+      "2020": 72500
+    },
+    "latest": 72500,
+    "highest": 72500,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 58800,
+      "2020": 65000
+    },
+    "geo": "Nipissing"
+  },
+  "3549": {
+    "byYear": {
+      "2015": 65000,
+      "2020": 72500
+    },
+    "latest": 72500,
+    "highest": 72500,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 58800,
+      "2020": 65500
+    },
+    "geo": "Parry Sound"
+  },
+  "3551": {
+    "byYear": {
+      "2015": 54400,
+      "2020": 63600
+    },
+    "latest": 63600,
+    "highest": 63600,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 51200,
+      "2020": 59600
+    },
+    "geo": "Manitoulin"
+  },
+  "3552": {
+    "byYear": {
+      "2015": 70500,
+      "2020": 76000
+    },
+    "latest": 76000,
+    "highest": 76000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 62800,
+      "2020": 67500
+    },
+    "geo": "Sudbury"
+  },
+  "3553": {
+    "byYear": {
+      "2015": 77500,
+      "2020": 84000
+    },
+    "latest": 84000,
+    "highest": 84000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 68000,
+      "2020": 74000
+    },
+    "geo": "Greater Sudbury / Grand Sudbury"
+  },
+  "3554": {
+    "byYear": {
+      "2015": 64000,
+      "2020": 70500
+    },
+    "latest": 70500,
+    "highest": 70500,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 57200,
+      "2020": 63200
+    },
+    "geo": "Timiskaming"
+  },
+  "3556": {
+    "byYear": {
+      "2015": 74000,
+      "2020": 78500
+    },
+    "latest": 78500,
+    "highest": 78500,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 65000,
+      "2020": 70000
+    },
+    "geo": "Cochrane"
+  },
+  "3557": {
+    "byYear": {
+      "2015": 63600,
+      "2020": 70000
+    },
+    "latest": 70000,
+    "highest": 70000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 57600,
+      "2020": 63600
+    },
+    "geo": "Algoma"
+  },
+  "3558": {
+    "byYear": {
+      "2015": 73500,
+      "2020": 79500
+    },
+    "latest": 79500,
+    "highest": 79500,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 65000,
+      "2020": 70500
+    },
+    "geo": "Thunder Bay"
+  },
+  "3559": {
+    "byYear": {
+      "2015": 69500,
+      "2020": 78000
+    },
+    "latest": 78000,
+    "highest": 78000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 62400,
+      "2020": 69500
+    },
+    "geo": "Rainy River"
+  },
+  "3560": {
+    "byYear": {
+      "2015": 71500,
+      "2020": 78500
+    },
+    "latest": 78500,
+    "highest": 78500,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 65000,
+      "2020": 71500
+    },
+    "geo": "Kenora"
+  },
+  "4601": {
+    "byYear": {
+      "2015": 68000,
+      "2020": 72500
+    },
+    "latest": 72500,
+    "highest": 72500,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 59200,
+      "2020": 63600
+    },
+    "geo": "Division No.  1"
+  },
+  "4602": {
+    "byYear": {
+      "2015": 81000,
+      "2020": 86000
+    },
+    "latest": 86000,
+    "highest": 86000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 70000,
+      "2020": 75000
+    },
+    "geo": "Division No.  2"
+  },
+  "4603": {
+    "byYear": {
+      "2015": 71000,
+      "2020": 76000
+    },
+    "latest": 76000,
+    "highest": 76000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 62800,
+      "2020": 67000
+    },
+    "geo": "Division No.  3"
+  },
+  "4604": {
+    "byYear": {
+      "2015": 61600,
+      "2020": 68000
+    },
+    "latest": 68000,
+    "highest": 68000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 54000,
+      "2020": 60400
+    },
+    "geo": "Division No.  4"
+  },
+  "4605": {
+    "byYear": {
+      "2015": 68500,
+      "2020": 70500
+    },
+    "latest": 70500,
+    "highest": 70500,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 59600,
+      "2020": 62000
+    },
+    "geo": "Division No.  5"
+  },
+  "4606": {
+    "byYear": {
+      "2015": 69500,
+      "2020": 71000
+    },
+    "latest": 71000,
+    "highest": 71000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 61200,
+      "2020": 62800
+    },
+    "geo": "Division No.  6"
+  },
+  "4607": {
+    "byYear": {
+      "2015": 75000,
+      "2020": 79500
+    },
+    "latest": 79500,
+    "highest": 79500,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 64500,
+      "2020": 68000
+    },
+    "geo": "Division No.  7"
+  },
+  "4608": {
+    "byYear": {
+      "2015": 58400,
+      "2020": 67500
+    },
+    "latest": 67500,
+    "highest": 67500,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 52800,
+      "2020": 60400
+    },
+    "geo": "Division No.  8"
+  },
+  "4609": {
+    "byYear": {
+      "2015": 66500,
+      "2020": 72500
+    },
+    "latest": 72500,
+    "highest": 72500,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 58400,
+      "2020": 63200
+    },
+    "geo": "Division No.  9"
+  },
+  "4610": {
+    "byYear": {
+      "2015": 118000,
+      "2020": 127000
+    },
+    "latest": 127000,
+    "highest": 127000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 97000,
+      "2020": 104000
+    },
+    "geo": "Division No. 10"
+  },
+  "4611": {
+    "byYear": {
+      "2015": 74000,
+      "2020": 80000
+    },
+    "latest": 80000,
+    "highest": 80000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 64000,
+      "2020": 69500
+    },
+    "geo": "Division No. 11"
+  },
+  "4612": {
+    "byYear": {
+      "2015": 96000,
+      "2020": 102000
+    },
+    "latest": 102000,
+    "highest": 102000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 80000,
+      "2020": 85000
+    },
+    "geo": "Division No. 12"
+  },
+  "4613": {
+    "byYear": {
+      "2015": 96000,
+      "2020": 99000
+    },
+    "latest": 99000,
+    "highest": 99000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 80000,
+      "2020": 83000
+    },
+    "geo": "Division No. 13"
+  },
+  "4614": {
+    "byYear": {
+      "2015": 94000,
+      "2020": 95000
+    },
+    "latest": 95000,
+    "highest": 95000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 79000,
+      "2020": 80000
+    },
+    "geo": "Division No. 14"
+  },
+  "4615": {
+    "byYear": {
+      "2015": 65500,
+      "2020": 71500
+    },
+    "latest": 71500,
+    "highest": 71500,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 57600,
+      "2020": 62800
+    },
+    "geo": "Division No. 15"
+  },
+  "4616": {
+    "byYear": {
+      "2015": 55600,
+      "2020": 62000
+    },
+    "latest": 62000,
+    "highest": 62000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 50800,
+      "2020": 56400
+    },
+    "geo": "Division No. 16"
+  },
+  "4617": {
+    "byYear": {
+      "2015": 54800,
+      "2020": 61200
+    },
+    "latest": 61200,
+    "highest": 61200,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 49600,
+      "2020": 54800
+    },
+    "geo": "Division No. 17"
+  },
+  "4618": {
+    "byYear": {
+      "2015": 58800,
+      "2020": 64000
+    },
+    "latest": 64000,
+    "highest": 64000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 52800,
+      "2020": 57200
+    },
+    "geo": "Division No. 18"
+  },
+  "4619": {
+    "byYear": {
+      "2015": 38000,
+      "2020": 54800
+    },
+    "latest": 54800,
+    "highest": 54800,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 37200,
+      "2020": 53600
+    },
+    "geo": "Division No. 19"
+  },
+  "4620": {
+    "byYear": {
+      "2015": 58000,
+      "2020": 64000
+    },
+    "latest": 64000,
+    "highest": 64000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 52800,
+      "2020": 57200
+    },
+    "geo": "Division No. 20"
+  },
+  "4621": {
+    "byYear": {
+      "2015": 78000,
+      "2020": 83000
+    },
+    "latest": 83000,
+    "highest": 83000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 69000,
+      "2020": 73500
+    },
+    "geo": "Division No. 21"
+  },
+  "4622": {
+    "byYear": {
+      "2015": 69500,
+      "2020": 80000
+    },
+    "latest": 80000,
+    "highest": 80000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 64500,
+      "2020": 74500
+    },
+    "geo": "Division No. 22"
+  },
+  "4623": {
+    "byYear": {
+      "2015": 59600,
+      "2020": 82000
+    },
+    "latest": 82000,
+    "highest": 82000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 56400,
+      "2020": 74500
+    },
+    "geo": "Division No. 23"
+  },
+  "4701": {
+    "byYear": {
+      "2015": 95000,
+      "2020": 88000
+    },
+    "latest": 88000,
+    "highest": 95000,
+    "highestYear": "2015",
+    "afterTax": {
+      "2015": 80000,
+      "2020": 76500
+    },
+    "geo": "Division No.  1"
+  },
+  "4702": {
+    "byYear": {
+      "2015": 83000,
+      "2020": 80000
+    },
+    "latest": 80000,
+    "highest": 83000,
+    "highestYear": "2015",
+    "afterTax": {
+      "2015": 72500,
+      "2020": 70500
+    },
+    "geo": "Division No.  2"
+  },
+  "4703": {
+    "byYear": {
+      "2015": 70000,
+      "2020": 70000
+    },
+    "latest": 70000,
+    "highest": 70000,
+    "highestYear": "2015",
+    "afterTax": {
+      "2015": 62800,
+      "2020": 62800
+    },
+    "geo": "Division No.  3"
+  },
+  "4704": {
+    "byYear": {
+      "2015": 70500,
+      "2020": 70000
+    },
+    "latest": 70000,
+    "highest": 70500,
+    "highestYear": "2015",
+    "afterTax": {
+      "2015": 62800,
+      "2020": 62400
+    },
+    "geo": "Division No.  4"
+  },
+  "4705": {
+    "byYear": {
+      "2015": 73500,
+      "2020": 77000
+    },
+    "latest": 77000,
+    "highest": 77000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 65000,
+      "2020": 68500
+    },
+    "geo": "Division No.  5"
+  },
+  "4706": {
+    "byYear": {
+      "2015": 89000,
+      "2020": 89000
+    },
+    "latest": 89000,
+    "highest": 89000,
+    "highestYear": "2015",
+    "afterTax": {
+      "2015": 77000,
+      "2020": 77500
+    },
+    "geo": "Division No.  6"
+  },
+  "4707": {
+    "byYear": {
+      "2015": 74500,
+      "2020": 74500
+    },
+    "latest": 74500,
+    "highest": 74500,
+    "highestYear": "2015",
+    "afterTax": {
+      "2015": 65500,
+      "2020": 66500
+    },
+    "geo": "Division No.  7"
+  },
+  "4708": {
+    "byYear": {
+      "2015": 80000,
+      "2020": 79500
+    },
+    "latest": 79500,
+    "highest": 80000,
+    "highestYear": "2015",
+    "afterTax": {
+      "2015": 70000,
+      "2020": 70000
+    },
+    "geo": "Division No.  8"
+  },
+  "4709": {
+    "byYear": {
+      "2015": 63600,
+      "2020": 68500
+    },
+    "latest": 68500,
+    "highest": 68500,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 57600,
+      "2020": 62000
+    },
+    "geo": "Division No.  9"
+  },
+  "4710": {
+    "byYear": {
+      "2015": 55600,
+      "2020": 61200
+    },
+    "latest": 61200,
+    "highest": 61200,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 50800,
+      "2020": 56800
+    },
+    "geo": "Division No. 10"
+  },
+  "4711": {
+    "byYear": {
+      "2015": 89000,
+      "2020": 88000
+    },
+    "latest": 88000,
+    "highest": 89000,
+    "highestYear": "2015",
+    "afterTax": {
+      "2015": 76500,
+      "2020": 77000
+    },
+    "geo": "Division No. 11"
+  },
+  "4712": {
+    "byYear": {
+      "2015": 82000,
+      "2020": 82000
+    },
+    "latest": 82000,
+    "highest": 82000,
+    "highestYear": "2015",
+    "afterTax": {
+      "2015": 71500,
+      "2020": 72500
+    },
+    "geo": "Division No. 12"
+  },
+  "4713": {
+    "byYear": {
+      "2015": 86000,
+      "2020": 83000
+    },
+    "latest": 83000,
+    "highest": 86000,
+    "highestYear": "2015",
+    "afterTax": {
+      "2015": 74000,
+      "2020": 73000
+    },
+    "geo": "Division No. 13"
+  },
+  "4714": {
+    "byYear": {
+      "2015": 64000,
+      "2020": 69500
+    },
+    "latest": 69500,
+    "highest": 69500,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 57600,
+      "2020": 62400
+    },
+    "geo": "Division No. 14"
+  },
+  "4715": {
+    "byYear": {
+      "2015": 77500,
+      "2020": 80000
+    },
+    "latest": 80000,
+    "highest": 80000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 68500,
+      "2020": 71500
+    },
+    "geo": "Division No. 15"
+  },
+  "4716": {
+    "byYear": {
+      "2015": 63200,
+      "2020": 69000
+    },
+    "latest": 69000,
+    "highest": 69000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 57200,
+      "2020": 62800
+    },
+    "geo": "Division No. 16"
+  },
+  "4717": {
+    "byYear": {
+      "2015": 82000,
+      "2020": 79000
+    },
+    "latest": 79000,
+    "highest": 82000,
+    "highestYear": "2015",
+    "afterTax": {
+      "2015": 71500,
+      "2020": 70500
+    },
+    "geo": "Division No. 17"
+  },
+  "4718": {
+    "byYear": {
+      "2015": 56800,
+      "2020": 72500
+    },
+    "latest": 72500,
+    "highest": 72500,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 54800,
+      "2020": 69000
+    },
+    "geo": "Division No. 18"
+  },
+  "4801": {
+    "byYear": {
+      "2015": 81000,
+      "2020": 80000
+    },
+    "latest": 80000,
+    "highest": 81000,
+    "highestYear": "2015",
+    "afterTax": {
+      "2015": 71500,
+      "2020": 71500
+    },
+    "geo": "Division No.  1"
+  },
+  "4802": {
+    "byYear": {
+      "2015": 83000,
+      "2020": 85000
+    },
+    "latest": 85000,
+    "highest": 85000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 73000,
+      "2020": 75500
+    },
+    "geo": "Division No.  2"
+  },
+  "4803": {
+    "byYear": {
+      "2015": 70000,
+      "2020": 74500
+    },
+    "latest": 74500,
+    "highest": 74500,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 64000,
+      "2020": 68500
+    },
+    "geo": "Division No.  3"
+  },
+  "4804": {
+    "byYear": {
+      "2015": 84000,
+      "2020": 77500
+    },
+    "latest": 77500,
+    "highest": 84000,
+    "highestYear": "2015",
+    "afterTax": {
+      "2015": 73500,
+      "2020": 69000
+    },
+    "geo": "Division No.  4"
+  },
+  "4805": {
+    "byYear": {
+      "2015": 84000,
+      "2020": 82000
+    },
+    "latest": 82000,
+    "highest": 84000,
+    "highestYear": "2015",
+    "afterTax": {
+      "2015": 73000,
+      "2020": 73000
+    },
+    "geo": "Division No.  5"
+  },
+  "4806": {
+    "byYear": {
+      "2015": 108000,
+      "2020": 100000
+    },
+    "latest": 100000,
+    "highest": 108000,
+    "highestYear": "2015",
+    "afterTax": {
+      "2015": 92000,
+      "2020": 87000
+    },
+    "geo": "Division No.  6"
+  },
+  "4807": {
+    "byYear": {
+      "2015": 89000,
+      "2020": 82000
+    },
+    "latest": 82000,
+    "highest": 89000,
+    "highestYear": "2015",
+    "afterTax": {
+      "2015": 77500,
+      "2020": 72500
+    },
+    "geo": "Division No.  7"
+  },
+  "4808": {
+    "byYear": {
+      "2015": 94000,
+      "2020": 87000
+    },
+    "latest": 87000,
+    "highest": 94000,
+    "highestYear": "2015",
+    "afterTax": {
+      "2015": 81000,
+      "2020": 76500
+    },
+    "geo": "Division No.  8"
+  },
+  "4809": {
+    "byYear": {
+      "2015": 89000,
+      "2020": 80000
+    },
+    "latest": 80000,
+    "highest": 89000,
+    "highestYear": "2015",
+    "afterTax": {
+      "2015": 77500,
+      "2020": 71500
+    },
+    "geo": "Division No.  9"
+  },
+  "4810": {
+    "byYear": {
+      "2015": 89000,
+      "2020": 83000
+    },
+    "latest": 83000,
+    "highest": 89000,
+    "highestYear": "2015",
+    "afterTax": {
+      "2015": 77500,
+      "2020": 73500
+    },
+    "geo": "Division No. 10"
+  },
+  "4811": {
+    "byYear": {
+      "2015": 102000,
+      "2020": 96000
+    },
+    "latest": 96000,
+    "highest": 102000,
+    "highestYear": "2015",
+    "afterTax": {
+      "2015": 87000,
+      "2020": 83000
+    },
+    "geo": "Division No. 11"
+  },
+  "4812": {
+    "byYear": {
+      "2015": 102000,
+      "2020": 92000
+    },
+    "latest": 92000,
+    "highest": 102000,
+    "highestYear": "2015",
+    "afterTax": {
+      "2015": 87000,
+      "2020": 81000
+    },
+    "geo": "Division No. 12"
+  },
+  "4813": {
+    "byYear": {
+      "2015": 89000,
+      "2020": 83000
+    },
+    "latest": 83000,
+    "highest": 89000,
+    "highestYear": "2015",
+    "afterTax": {
+      "2015": 77000,
+      "2020": 73500
+    },
+    "geo": "Division No. 13"
+  },
+  "4814": {
+    "byYear": {
+      "2015": 104000,
+      "2020": 98000
+    },
+    "latest": 98000,
+    "highest": 104000,
+    "highestYear": "2015",
+    "afterTax": {
+      "2015": 87000,
+      "2020": 84000
+    },
+    "geo": "Division No. 14"
+  },
+  "4815": {
+    "byYear": {
+      "2015": 93000,
+      "2020": 96000
+    },
+    "latest": 96000,
+    "highest": 96000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 80000,
+      "2020": 83000
+    },
+    "geo": "Division No. 15"
+  },
+  "4816": {
+    "byYear": {
+      "2015": 208000,
+      "2020": 182000
+    },
+    "latest": 182000,
+    "highest": 208000,
+    "highestYear": "2015",
+    "afterTax": {
+      "2015": 158000,
+      "2020": 142000
+    },
+    "geo": "Division No. 16"
+  },
+  "4817": {
+    "byYear": {
+      "2015": 85000,
+      "2020": 87000
+    },
+    "latest": 87000,
+    "highest": 87000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 76000,
+      "2020": 79500
+    },
+    "geo": "Division No. 17"
+  },
+  "4818": {
+    "byYear": {
+      "2015": 100000,
+      "2020": 93000
+    },
+    "latest": 93000,
+    "highest": 100000,
+    "highestYear": "2015",
+    "afterTax": {
+      "2015": 86000,
+      "2020": 82000
+    },
+    "geo": "Division No. 18"
+  },
+  "4819": {
+    "byYear": {
+      "2015": 112000,
+      "2020": 101000
+    },
+    "latest": 101000,
+    "highest": 112000,
+    "highestYear": "2015",
+    "afterTax": {
+      "2015": 94000,
+      "2020": 88000
+    },
+    "geo": "Division No. 19"
+  },
+  "5901": {
+    "byYear": {
+      "2015": 83000,
+      "2020": 88000
+    },
+    "latest": 88000,
+    "highest": 88000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 72500,
+      "2020": 78500
+    },
+    "geo": "East Kootenay"
+  },
+  "5903": {
+    "byYear": {
+      "2015": 60000,
+      "2020": 69000
+    },
+    "latest": 69000,
+    "highest": 69000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 54000,
+      "2020": 62800
+    },
+    "geo": "Central Kootenay"
+  },
+  "5905": {
+    "byYear": {
+      "2015": 64500,
+      "2020": 72000
+    },
+    "latest": 72000,
+    "highest": 72000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 57200,
+      "2020": 65000
+    },
+    "geo": "Kootenay Boundary"
+  },
+  "5907": {
+    "byYear": {
+      "2015": 61600,
+      "2020": 71000
+    },
+    "latest": 71000,
+    "highest": 71000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 55600,
+      "2020": 64500
+    },
+    "geo": "Okanagan-Similkameen"
+  },
+  "5909": {
+    "byYear": {
+      "2015": 75000,
+      "2020": 86000
+    },
+    "latest": 86000,
+    "highest": 86000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 66000,
+      "2020": 77500
+    },
+    "geo": "Fraser Valley"
+  },
+  "5915": {
+    "byYear": {
+      "2015": 78500,
+      "2020": 90000
+    },
+    "latest": 90000,
+    "highest": 90000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 68500,
+      "2020": 79500
+    },
+    "geo": "Greater Vancouver"
+  },
+  "5917": {
+    "byYear": {
+      "2015": 75500,
+      "2020": 84000
+    },
+    "latest": 84000,
+    "highest": 84000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 65500,
+      "2020": 75000
+    },
+    "geo": "Capital"
+  },
+  "5919": {
+    "byYear": {
+      "2015": 70500,
+      "2020": 79500
+    },
+    "latest": 79500,
+    "highest": 79500,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 62400,
+      "2020": 72000
+    },
+    "geo": "Cowichan Valley"
+  },
+  "5921": {
+    "byYear": {
+      "2015": 67500,
+      "2020": 76000
+    },
+    "latest": 76000,
+    "highest": 76000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 60000,
+      "2020": 68500
+    },
+    "geo": "Nanaimo"
+  },
+  "5923": {
+    "byYear": {
+      "2015": 60000,
+      "2020": 69000
+    },
+    "latest": 69000,
+    "highest": 69000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 53600,
+      "2020": 63200
+    },
+    "geo": "Alberni-Clayoquot"
+  },
+  "5924": {
+    "byYear": {
+      "2015": 67500,
+      "2020": 75000
+    },
+    "latest": 75000,
+    "highest": 75000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 60000,
+      "2020": 67500
+    },
+    "geo": "Strathcona"
+  },
+  "5926": {
+    "byYear": {
+      "2015": 68500,
+      "2020": 77500
+    },
+    "latest": 77500,
+    "highest": 77500,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 60800,
+      "2020": 70000
+    },
+    "geo": "Comox Valley"
+  },
+  "5927": {
+    "byYear": {
+      "2015": 57600,
+      "2020": 64000
+    },
+    "latest": 64000,
+    "highest": 64000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 52000,
+      "2020": 58800
+    },
+    "geo": "Powell River"
+  },
+  "5929": {
+    "byYear": {
+      "2015": 65000,
+      "2020": 74000
+    },
+    "latest": 74000,
+    "highest": 74000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 58000,
+      "2020": 67000
+    },
+    "geo": "Sunshine Coast"
+  },
+  "5931": {
+    "byYear": {
+      "2015": 85000,
+      "2020": 99000
+    },
+    "latest": 99000,
+    "highest": 99000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 74000,
+      "2020": 87000
+    },
+    "geo": "Squamish-Lillooet"
+  },
+  "5933": {
+    "byYear": {
+      "2015": 75000,
+      "2020": 82000
+    },
+    "latest": 82000,
+    "highest": 82000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 66000,
+      "2020": 73500
+    },
+    "geo": "Thompson-Nicola"
+  },
+  "5935": {
+    "byYear": {
+      "2015": 77000,
+      "2020": 85000
+    },
+    "latest": 85000,
+    "highest": 85000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 67500,
+      "2020": 75500
+    },
+    "geo": "Central Okanagan"
+  },
+  "5937": {
+    "byYear": {
+      "2015": 68500,
+      "2020": 77500
+    },
+    "latest": 77500,
+    "highest": 77500,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 60800,
+      "2020": 70000
+    },
+    "geo": "North Okanagan"
+  },
+  "5939": {
+    "byYear": {
+      "2015": 69000,
+      "2020": 77000
+    },
+    "latest": 77000,
+    "highest": 77000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 61600,
+      "2020": 69500
+    },
+    "geo": "Columbia-Shuswap"
+  },
+  "5941": {
+    "byYear": {
+      "2015": 69000,
+      "2020": 72000
+    },
+    "latest": 72000,
+    "highest": 72000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 60800,
+      "2020": 65000
+    },
+    "geo": "Cariboo"
+  },
+  "5943": {
+    "byYear": {
+      "2015": 63600,
+      "2020": 68000
+    },
+    "latest": 68000,
+    "highest": 68000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 56800,
+      "2020": 62000
+    },
+    "geo": "Mount Waddington"
+  },
+  "5945": {
+    "byYear": {
+      "2015": 52000,
+      "2020": 57600
+    },
+    "latest": 57600,
+    "highest": 57600,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 49600,
+      "2020": 55200
+    },
+    "geo": "Central Coast"
+  },
+  "5947": {
+    "byYear": {
+      "2015": 69500,
+      "2020": 83000
+    },
+    "latest": 83000,
+    "highest": 83000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 62000,
+      "2020": 74000
+    },
+    "geo": "Skeena-Queen Charlotte"
+  },
+  "5949": {
+    "byYear": {
+      "2015": 77500,
+      "2020": 87000
+    },
+    "latest": 87000,
+    "highest": 87000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 68000,
+      "2020": 77000
+    },
+    "geo": "Kitimat-Stikine"
+  },
+  "5951": {
+    "byYear": {
+      "2015": 82000,
+      "2020": 85000
+    },
+    "latest": 85000,
+    "highest": 85000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 71500,
+      "2020": 75500
+    },
+    "geo": "Bulkley-Nechako"
+  },
+  "5953": {
+    "byYear": {
+      "2015": 84000,
+      "2020": 89000
+    },
+    "latest": 89000,
+    "highest": 89000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 72500,
+      "2020": 78500
+    },
+    "geo": "Fraser-Fort George"
+  },
+  "5955": {
+    "byYear": {
+      "2015": 102000,
+      "2020": 97000
+    },
+    "latest": 97000,
+    "highest": 102000,
+    "highestYear": "2015",
+    "afterTax": {
+      "2015": 86000,
+      "2020": 84000
+    },
+    "geo": "Peace River"
+  },
+  "5957": {
+    "byYear": {
+      "2015": 54800,
+      "2020": 61600
+    },
+    "latest": 61600,
+    "highest": 61600,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 50400,
+      "2020": 57600
+    },
+    "geo": "Stikine"
+  },
+  "5959": {
+    "byYear": {
+      "2015": 97000,
+      "2020": 82000
+    },
+    "latest": 82000,
+    "highest": 97000,
+    "highestYear": "2015",
+    "afterTax": {
+      "2015": 83000,
+      "2020": 74500
+    },
+    "geo": "Northern Rockies"
+  },
+  "6001": {
+    "byYear": {
+      "2015": 92000,
+      "2020": 100000
+    },
+    "latest": 100000,
+    "highest": 100000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 80000,
+      "2020": 88000
+    },
+    "geo": "Yukon"
+  },
+  "6101": {
+    "byYear": {
+      "2015": 88000,
+      "2020": 100000
+    },
+    "latest": 100000,
+    "highest": 100000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 79000,
+      "2020": 89000
+    },
+    "geo": "Region 1"
+  },
+  "6102": {
+    "byYear": {
+      "2015": 114000,
+      "2020": 113000
+    },
+    "latest": 113000,
+    "highest": 114000,
+    "highestYear": "2015",
+    "afterTax": {
+      "2015": 96000,
+      "2020": 100000
+    },
+    "geo": "Region 2"
+  },
+  "6103": {
+    "byYear": {
+      "2015": 92000,
+      "2020": 116000
+    },
+    "latest": 116000,
+    "highest": 116000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 85000,
+      "2020": 106000
+    },
+    "geo": "Region 3"
+  },
+  "6104": {
+    "byYear": {
+      "2015": 82000,
+      "2020": 83000
+    },
+    "latest": 83000,
+    "highest": 83000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 74500,
+      "2020": 77000
+    },
+    "geo": "Region 4"
+  },
+  "6105": {
+    "byYear": {
+      "2015": 113000,
+      "2020": 118000
+    },
+    "latest": 118000,
+    "highest": 118000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 97000,
+      "2020": 103000
+    },
+    "geo": "Region 5"
+  },
+  "6106": {
+    "byYear": {
+      "2015": 153000,
+      "2020": 147000
+    },
+    "latest": 147000,
+    "highest": 153000,
+    "highestYear": "2015",
+    "afterTax": {
+      "2015": 128000,
+      "2020": 125000
+    },
+    "geo": "Region 6"
+  },
+  "6204": {
+    "byYear": {
+      "2015": 113000,
+      "2020": 123000
+    },
+    "latest": 123000,
+    "highest": 123000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 98000,
+      "2020": 108000
+    },
+    "geo": "Qikiqtaaluk"
+  },
+  "6205": {
+    "byYear": {
+      "2015": 101000,
+      "2020": 114000
+    },
+    "latest": 114000,
+    "highest": 114000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 89000,
+      "2020": 103000
+    },
+    "geo": "Kivalliq"
+  },
+  "6208": {
+    "byYear": {
+      "2015": 84000,
+      "2020": 104000
+    },
+    "latest": 104000,
+    "highest": 104000,
+    "highestYear": "2020",
+    "afterTax": {
+      "2015": 76000,
+      "2020": 94000
+    },
+    "geo": "Kitikmeot"
+  }
+}

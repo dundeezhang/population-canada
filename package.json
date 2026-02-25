@@ -7,17 +7,19 @@
     "serve": "npx serve@latest out -l 3000"
   },
   "dependencies": {
+    "d3-selection": "^3",
+    "d3-zoom": "^3",
+    "dompurify": "^3.3.1",
     "next": "^15",
     "react": "^19",
-    "react-dom": "^19",
-    "d3-zoom": "^3",
-    "d3-selection": "^3"
+    "react-dom": "^19"
   },
   "devDependencies": {
-    "typescript": "^5",
-    "@types/react": "^19",
-    "@types/node": "^22",
+    "@types/d3-selection": "^3",
     "@types/d3-zoom": "^3",
-    "@types/d3-selection": "^3"
+    "@types/dompurify": "^3.0.5",
+    "@types/node": "^22",
+    "@types/react": "^19",
+    "typescript": "^5"
   }
 }
