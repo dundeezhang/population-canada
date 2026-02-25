@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "When Did Canada Peak?",
+  title: "Canada by the Numbers",
   description:
-    "Interactive map showing when each Canadian census division reached its peak population",
+    "Interactive maps exploring Canadian census data across population, politics, and income",
 };
 
 export default function RootLayout({

@@ -377,6 +377,180 @@ main {
   margin-top: 0.5rem;
 }
 
+/* ── Landing page ──────────────────────────────────────── */
+.landing {
+  flex: 1;
+  overflow-y: auto;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100dvh;
+  padding: 3rem 2rem;
+}
+
+.landing-content {
+  max-width: 720px;
+  width: 100%;
+}
+
+.landing-header {
+  text-align: left;
+  border-bottom: none;
+  padding: 0;
+  margin-bottom: 2.8rem;
+}
+
+.landing-kicker {
+  font-size: 0.75rem;
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  color: #999;
+  margin-bottom: 0.8rem;
+}
+
+.landing-title {
+  font-size: 2.8rem;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  color: #111;
+  line-height: 1.1;
+}
+
+.landing-rule {
+  width: 48px;
+  height: 3px;
+  background: #08519c;
+  margin: 1rem 0;
+}
+
+.landing-subtitle {
+  font-size: 1.05rem;
+  color: #666;
+  line-height: 1.5;
+}
+
+/* ── Navigation cards ─────────────────────────────────── */
+.landing-nav {
+  display: flex;
+  flex-direction: column;
+  gap: 1px;
+  background: #e0ddd8;
+  border: 1px solid #e0ddd8;
+  margin-bottom: 3rem;
+}
+
+.nav-card {
+  display: block;
+  text-decoration: none;
+  color: inherit;
+  background: #fff;
+  position: relative;
+  transition: background 0.2s ease;
+}
+
+.nav-card::before {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  bottom: 0;
+  width: 3px;
+  background: var(--accent);
+  transition: width 0.2s ease;
+}
+
+.nav-card:hover {
+  background: #fafaf8;
+}
+
+.nav-card:hover::before {
+  width: 6px;
+}
+
+.nav-card-inner {
+  padding: 1.3rem 1.5rem 1.3rem 1.8rem;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  grid-template-rows: auto auto;
+  column-gap: 1.5rem;
+  align-items: start;
+}
+
+.nav-card-title {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #111;
+  grid-column: 1;
+  grid-row: 1;
+}
+
+.nav-card-desc {
+  font-size: 0.85rem;
+  color: #666;
+  line-height: 1.5;
+  margin-top: 0.3rem;
+  grid-column: 1;
+  grid-row: 2;
+}
+
+.nav-card-arrow {
+  font-size: 1.3rem;
+  color: #bbb;
+  grid-column: 2;
+  grid-row: 1 / 3;
+  align-self: center;
+  transition: color 0.2s ease, transform 0.2s ease;
+}
+
+.nav-card:hover .nav-card-arrow {
+  color: var(--accent);
+  transform: translateX(3px);
+}
+
+.nav-card-status {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 0.08em;
+  color: #aaa;
+  border: 1px solid #ddd;
+  padding: 0.15rem 0.5rem;
+  border-radius: 2px;
+  grid-column: 2;
+  grid-row: 1 / 3;
+  align-self: center;
+}
+
+/* ── Landing footer ───────────────────────────────────── */
+.landing-footer {
+  font-size: 0.78rem;
+  color: #aaa;
+  border-top: 1px solid #e0ddd8;
+  padding-top: 1.2rem;
+  display: flex;
+  justify-content: space-between;
+}
+
+.landing-footer a {
+  color: #888;
+  text-decoration: underline;
+  text-decoration-color: #ccc;
+}
+
+.landing-footer a:hover {
+  color: #111;
+}
+
+/* ── Placeholder (coming soon pages) ──────────────────── */
+.placeholder {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #aaa;
+  font-size: 1.1rem;
+  font-style: italic;
+}
+
 /* ── Responsive ─────────────────────────────────────────── */
 @media (max-width: 900px) {
   .sidebar-overlay {
@@ -388,5 +562,17 @@ main {
   }
   header .subtitle {
     font-size: 0.85rem;
+  }
+
+  .landing {
+    padding: 2rem 1.2rem;
+    align-items: flex-start;
+  }
+  .landing-title {
+    font-size: 2rem;
+  }
+  .landing-footer {
+    flex-direction: column;
+    gap: 0.3rem;
   }
 }

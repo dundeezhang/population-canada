@@ -35,3 +35,53 @@ export function fmtNumShort(n: number): string {
   if (n >= 1_000) return Math.round(n / 1_000) + "K";
   return String(n);
 }
+
+/* ── Income types ──────────────────────────────────────── */
+
+export interface IncomeRegion {
+  id: string;
+  d: string;
+  name: string;
+  type: string;
+  province: string;
+  medianIncome: number | null;
+  highestIncome: number | null;
+  highestYear: string | null;
+  income: Record<string, number>;
+  afterTax: Record<string, number>;
+}
+
+export interface IncomeBracket {
+  min: number;
+  max: number;
+  label: string;
+  color: string;
+}
+
+export const INCOME_BRACKETS: IncomeBracket[] = [
+  { min: 0, max: 60000, label: "< $60K", color: "#d5efcf" },
+  { min: 60000, max: 72000, label: "$60K\u2013$72K", color: "#bae4b3" },
+  { min: 72000, max: 84000, label: "$72K\u2013$84K", color: "#74c476" },
+  { min: 84000, max: 100000, label: "$84K\u2013$100K", color: "#31a354" },
+  { min: 100000, max: 132000, label: "$100K\u2013$132K", color: "#006d2c" },
+  { min: 132000, max: Infinity, label: "> $132K", color: "#00441b" },
+];
+
+export function getIncomeColor(income: number | null): string {
+  if (income == null) return NO_DATA_COLOR;
+  for (const b of INCOME_BRACKETS) {
+    if (income >= b.min && income < b.max) return b.color;
+  }
+  return NO_DATA_COLOR;
+}
+
+export function fmtIncome(n: number | null): string {
+  if (n == null) return "N/A";
+  return "$" + n.toLocaleString("en-CA");
+}
+
+export function fmtIncomeShort(n: number): string {
+  if (n >= 1_000_000) return "$" + (n / 1_000_000).toFixed(1) + "M";
+  if (n >= 1_000) return "$" + Math.round(n / 1_000) + "K";
+  return "$" + String(n);
+}

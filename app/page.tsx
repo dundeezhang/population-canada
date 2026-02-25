@@ -1,46 +1,90 @@
 import type { Metadata } from "next";
-import CanadaMap from "@/components/CanadaMap";
+import Link from "next/link";
 
 export const metadata: Metadata = {
-  title: "When Did Canada Peak?",
+  title: "Canada by the Numbers",
   description:
-    "Interactive map showing when each Canadian census division reached its peak population",
+    "Interactive maps exploring Canadian census data across population, politics, and income",
 };
 
-export default function Page() {
+const sections = [
+  {
+    href: "/population",
+    title: "Population",
+    desc: "When did each census division reach its peak? Explore four decades of demographic shifts across 293 regions.",
+    accent: "#08519c",
+    status: "",
+  },
+  {
+    href: "/politics",
+    title: "Politics",
+    desc: "How has the political landscape shifted? Voting patterns and representation mapped by census division.",
+    accent: "#a50f15",
+    status: "Coming soon",
+  },
+  {
+    href: "/income",
+    title: "Income",
+    desc: "Where is wealth concentrated — and where is it declining? Median household income mapped across 293 regions.",
+    accent: "#e6550d",
+    status: "",
+  },
+];
+
+export default function LandingPage() {
   return (
-    <>
-      <header>
-        <h1>When Did Canada Peak?</h1>
-        <p className="subtitle">
-          Every census division, coloured by the decade it reached its maximum
-          population
-        </p>
-        <p className="byline">
-          Data:{" "}
-          <a
-            href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710013901"
-            target="_blank"
-            rel="noopener"
-          >
-            Statistics Canada
-          </a>
-          , population estimates by census division, 1986&ndash;2022
-        </p>
-        <p className="byline">
-          By{" "}
-          <a href="https://dundeezhang.com" target="_blank" rel="noopener">
-            Dundee Zhang
-          </a>{" "}
-          2026, inspired by{" "}
-          <a href="https://audrlo.com/map" target="_blank" rel="noopener">
-            Audrey Lo
-          </a>
-        </p>
-      </header>
-      <main>
-        <CanadaMap />
-      </main>
-    </>
+    <div className="landing">
+      <div className="landing-content">
+        <header className="landing-header">
+          <p className="landing-kicker">Data&thinsp;/&thinsp;Maps&thinsp;/&thinsp;Canada</p>
+          <h1 className="landing-title">Canada by the Numbers</h1>
+          <div className="landing-rule" />
+          <p className="landing-subtitle">
+            Interactive maps exploring Canadian census data
+          </p>
+        </header>
+
+        <nav className="landing-nav">
+          {sections.map((s) => (
+            <Link
+              key={s.href}
+              href={s.href}
+              className="nav-card"
+              style={{ "--accent": s.accent } as React.CSSProperties}
+            >
+              <div className="nav-card-inner">
+                <h2 className="nav-card-title">{s.title}</h2>
+                <p className="nav-card-desc">{s.desc}</p>
+                {s.status ? (
+                  <span className="nav-card-status">{s.status}</span>
+                ) : (
+                  <span className="nav-card-arrow">&rarr;</span>
+                )}
+              </div>
+            </Link>
+          ))}
+        </nav>
+
+        <footer className="landing-footer">
+          <p>
+            By{" "}
+            <a href="https://dundeezhang.com" target="_blank" rel="noopener">
+              Dundee Zhang
+            </a>
+            {" "}&middot; 2026
+          </p>
+          <p>
+            Data from{" "}
+            <a
+              href="https://www150.statcan.gc.ca/t1/tbl1/en/tv.action?pid=1710013901"
+              target="_blank"
+              rel="noopener"
+            >
+              Statistics Canada
+            </a>
+          </p>
+        </footer>
+      </div>
+    </div>
   );
 }
